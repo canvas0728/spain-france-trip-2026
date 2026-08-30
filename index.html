@@ -1,0 +1,1161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>西班牙 · 法国 12 日旅行攻略（详细版）</title>
+<style>
+:root{
+  --navy:#12314e; --blue:#1f6f9c; --teal:#0e9594; --red:#d64541; --orange:#e8871e;
+  --gold:#b45309; --green:#2e9e6b;
+  --ink:#2d2a26; --muted:#7c7568; --line:#e7e1d6; --cream:#faf7f1; --card:#ffffff;
+  --radius:14px;
+  --shadow:0 2px 12px rgba(18,49,78,.07);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;color:var(--ink);background:var(--cream);line-height:1.78;font-size:15.5px}
+b,strong{font-weight:700}
+a{color:var(--blue)}
+.container{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* ============ HERO ============ */
+.hero{background:linear-gradient(135deg,#0d2a45 0%,#155077 48%,#0d7a76 100%);color:#fff;padding:56px 0 42px;position:relative;overflow:hidden}
+.hero::before,.hero::after{content:'';position:absolute;border-radius:50%;background:rgba(255,255,255,.05)}
+.hero::before{width:420px;height:420px;top:-160px;right:-120px}
+.hero::after{width:280px;height:280px;bottom:-140px;left:-80px}
+.hero .container{position:relative;z-index:1}
+.hero-tag{display:inline-block;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:3px 16px;font-size:12px;letter-spacing:4px;margin-bottom:18px}
+.hero h1{font-size:40px;letter-spacing:2px;line-height:1.3;font-weight:800}
+.hero h1 small{display:block;font-size:19px;font-weight:500;letter-spacing:6px;margin-top:10px;color:rgba(255,255,255,.85)}
+.hero-chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 8px}
+.hchip{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:8px 16px;font-size:13.5px;backdrop-filter:blur(2px)}
+.hchip b{color:#ffd98a}
+.countdown{margin-top:22px;display:inline-flex;align-items:center;gap:12px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:12px 20px;font-size:15px}
+.countdown b{color:#ffd98a;font-size:20px;font-variant-numeric:tabular-nums}
+/* 路线图 */
+.route{display:flex;flex-wrap:wrap;align-items:stretch;gap:0;margin-top:30px;justify-content:center}
+.rstop{display:flex;flex-direction:column;align-items:center;min-width:86px;padding:0 6px}
+.rdot{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#fff;border:2px solid rgba(255,255,255,.7);box-shadow:0 0 0 5px rgba(255,255,255,.12)}
+.rstop .rname{font-size:14.5px;font-weight:700;margin-top:8px}
+.rstop .rsub{font-size:11.5px;color:rgba(255,255,255,.75);line-height:1.5;text-align:center}
+.rleg{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:74px;padding-top:2px}
+.rleg svg{width:20px;height:20px;fill:rgba(255,255,255,.92);margin-bottom:2px}
+.rleg .rl2{font-size:10.5px;color:rgba(255,255,255,.72);text-align:center;line-height:1.4}
+.c-paris{background:#3b6ea5}.c-nice{background:#0e9594}.c-bcn{background:#d64541}.c-mad{background:#c98a12}.c-home{background:#5a6b7d}
+
+/* ============ 提醒横幅 ============ */
+.alerts{margin-top:-24px;position:relative;z-index:5}
+.alert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.alert-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 18px;border-top:4px solid var(--orange);font-size:13.5px;line-height:1.7}
+.alert-card.red{border-top-color:var(--red)}
+.alert-card.blue{border-top-color:var(--blue)}
+.alert-card h4{font-size:14.5px;margin-bottom:6px;color:var(--navy)}
+
+/* ============ 导航 ============ */
+.navbar{position:sticky;top:0;z-index:50;background:rgba(250,247,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);box-shadow:0 1px 8px rgba(18,49,78,.05)}
+.nav-inner{display:flex;align-items:center;gap:4px;max-width:1080px;margin:0 auto;padding:0 12px;overflow-x:auto;scrollbar-width:none}
+.nav-inner::-webkit-scrollbar{display:none}
+.navbar a{flex:none;text-decoration:none;color:var(--muted);font-size:14px;font-weight:600;padding:13px 14px;border-bottom:3px solid transparent;white-space:nowrap}
+.navbar a.on{color:var(--navy);border-bottom-color:var(--red)}
+.navbar .print-btn{margin-left:auto;flex:none;background:var(--navy);color:#fff;border:none;border-radius:8px;padding:7px 14px;font-size:13px;cursor:pointer;margin-top:6px;margin-bottom:6px}
+.navbar .print-btn:hover{background:var(--blue)}
+
+/* ============ 章节通用 ============ */
+main section{padding:52px 0 10px;scroll-margin-top:64px}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:8px}
+.sec-no{font-size:44px;font-weight:800;color:rgba(31,111,156,.16);line-height:1;letter-spacing:-2px}
+.sec-head h2{font-size:25px;color:var(--navy);letter-spacing:1px}
+.sec-sub{color:var(--muted);font-size:13.5px;margin-bottom:24px;padding-left:76px}
+@media(max-width:640px){.sec-sub{padding-left:0}}
+
+/* 卡片与表格 */
+.panel{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px 24px;margin-bottom:18px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13.8px}
+th{background:#f2ede3;color:var(--navy);font-size:12.5px;letter-spacing:1px;text-align:left;padding:10px 12px;white-space:nowrap}
+td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:none}
+td .sub{color:var(--muted);font-size:12.5px;display:block;line-height:1.6}
+.badge{display:inline-block;font-size:11.5px;font-weight:700;border-radius:6px;padding:2px 9px;white-space:nowrap;color:#fff}
+.b-must{background:var(--red)}.b-strong{background:var(--orange)}.b-rec{background:#c98a12}.b-free{background:var(--green)}
+
+/* 城市卡片 */
+.city-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px}
+.city-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:18px;border-top:5px solid var(--blue)}
+.city-card.c-nice{border-top-color:var(--teal)}
+.city-card.c-bcn{border-top-color:var(--red)}
+.city-card.c-mad{border-top-color:#c98a12}
+.city-card h3{font-size:17px;color:var(--navy);margin-bottom:2px}
+.city-card .en{font-size:11.5px;color:var(--muted);letter-spacing:2px;text-transform:uppercase}
+.city-card .dates{font-size:13px;font-weight:700;margin:10px 0 4px;color:var(--navy)}
+.city-card .stay{font-size:12.5px;color:var(--muted);line-height:1.6;margin-bottom:8px}
+.city-card .hl{font-size:12.5px;line-height:1.7;border-top:1px dashed var(--line);padding-top:8px}
+
+.note-box{background:#fdf6e8;border-left:4px solid var(--orange);border-radius:0 10px 10px 0;padding:14px 18px;font-size:13.5px;margin:14px 0;line-height:1.8}
+.note-box.blue{background:#eef5fa;border-left-color:var(--blue)}
+.note-box.red{background:#fdefee;border-left-color:var(--red)}
+.note-box .nt{font-weight:800;color:var(--navy);margin-right:6px}
+
+/* ============ 门票区 ============ */
+.city-block{margin-bottom:26px}
+.city-block>h3{font-size:17px;color:var(--navy);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.city-block>h3::before{content:'';width:8px;height:22px;border-radius:4px;background:var(--blue);display:inline-block}
+.city-block.nice>h3::before{background:var(--teal)}
+.city-block.bcn>h3::before{background:var(--red)}
+.city-block.mad>h3::before{background:#c98a12}
+.budget-strip{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:8px 0 6px}
+.bcell{background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:14px;text-align:center}
+.bcell .bv{font-size:20px;font-weight:800;color:var(--navy)}
+.bcell .bc{font-size:12.5px;color:var(--muted);margin-top:2px}
+.bcell.total{background:var(--navy);color:#fff}
+.bcell.total .bv{color:#ffd98a}.bcell.total .bc{color:rgba(255,255,255,.75)}
+
+/* ============ 预订日历时间轴 ============ */
+.cal-tl{position:relative;padding-left:30px}
+.cal-tl::before{content:'';position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.cal-item{position:relative;margin-bottom:20px;background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:16px 20px}
+.cal-item::before{content:'';position:absolute;left:-27px;top:22px;width:12px;height:12px;border-radius:50%;background:var(--red);border:2.5px solid #fff;box-shadow:0 0 0 2px var(--line)}
+.cal-item:nth-child(2)::before{background:var(--orange)}
+.cal-item:nth-child(3)::before{background:#c98a12}
+.cal-item:nth-child(4)::before{background:var(--teal)}
+.cal-item:nth-child(5)::before{background:var(--green)}
+.cal-when{display:inline-block;font-size:12.5px;font-weight:800;color:#fff;background:var(--navy);border-radius:6px;padding:2px 10px;margin-bottom:6px}
+.cal-item h4{font-size:15.5px;margin-bottom:4px}
+.cal-item p{font-size:13.5px;color:#4d473e;line-height:1.75}
+
+/* ============ 每日行程 ============ */
+.day-nav{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:none}
+.day-nav::-webkit-scrollbar{display:none}
+.day-nav a{flex:none;text-decoration:none;font-size:12.5px;font-weight:700;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 13px}
+.day-nav a:hover{border-color:var(--blue);color:var(--blue)}
+.day-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:22px;overflow:hidden;scroll-margin-top:70px}
+.day-head{display:flex;align-items:center;gap:14px;padding:16px 22px;color:#fff}
+.day-card.c-paris .day-head{background:linear-gradient(120deg,#3b6ea5,#2c577f)}
+.day-card.c-nice .day-head{background:linear-gradient(120deg,#0e9594,#0b7675)}
+.day-card.c-bcn .day-head{background:linear-gradient(120deg,#d64541,#b23a37)}
+.day-card.c-mad .day-head{background:linear-gradient(120deg,#c98a12,#a06d0d)}
+.day-card.c-fly .day-head{background:linear-gradient(120deg,#5a6b7d,#46545f)}
+.day-num{background:rgba(255,255,255,.2);border:1.5px solid rgba(255,255,255,.6);border-radius:10px;text-align:center;padding:4px 12px;min-width:66px}
+.day-num .dn{font-size:15px;font-weight:800;line-height:1.3}
+.day-num .dd{font-size:11px;opacity:.9}
+.day-head h3{font-size:17.5px;letter-spacing:.5px}
+.day-head .dtag{margin-left:auto;font-size:11.5px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);padding:2px 10px;border-radius:999px;white-space:nowrap}
+.day-body{padding:18px 22px 20px}
+.tl{border-left:2px solid #e5dfd3;padding-left:20px;margin:10px 0 14px 4px}
+.tl-item{position:relative;padding:5px 0;font-size:14px}
+.tl-item::before{content:'';position:absolute;left:-26px;top:15px;width:9px;height:9px;border-radius:50%;background:#fff;border:2.5px solid var(--blue)}
+.day-card.c-nice .tl-item::before{border-color:var(--teal)}
+.day-card.c-bcn .tl-item::before{border-color:var(--red)}
+.day-card.c-mad .tl-item::before{border-color:#c98a12}
+.day-card.c-fly .tl-item::before{border-color:#5a6b7d}
+.tl-time{font-weight:800;color:var(--navy);margin-right:8px;font-variant-numeric:tabular-nums;font-size:13px;white-space:nowrap}
+.tip-box{background:#f6f9f4;border-left:4px solid var(--green);border-radius:0 10px 10px 0;padding:11px 16px;font-size:13px;line-height:1.75;margin-top:10px}
+.tip-box .tt{font-weight:800;color:var(--green);margin-right:6px}
+.food-line{font-size:12.8px;color:var(--muted);margin-top:8px;padding-top:8px;border-top:1px dashed var(--line)}
+.food-line .fl{font-weight:800;color:#c98a12;margin-right:6px}
+
+/* ============ 注意事项 ============ */
+.tips-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tip-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px}
+.tip-card.wide{grid-column:1/-1}
+.tip-card h3{font-size:16.5px;color:var(--navy);margin-bottom:10px;padding-bottom:8px;border-bottom:2px solid var(--line);display:flex;align-items:center;gap:8px}
+.tip-card h3 .no{background:var(--navy);color:#fff;font-size:12px;border-radius:6px;padding:1px 9px}
+.tip-card ul{list-style:none}
+.tip-card li{font-size:13.6px;padding:7px 0 7px 18px;position:relative;border-bottom:1px dashed #f0ebe1;line-height:1.75}
+.tip-card li:last-child{border-bottom:none}
+.tip-card li::before{content:'';position:absolute;left:2px;top:16px;width:7px;height:7px;border-radius:50%;background:var(--teal)}
+.tip-card.hot{border-top:4px solid var(--red)}
+.tip-card li b{color:var(--navy)}
+
+/* ============ 行李清单 ============ */
+.pack-progress{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 22px;margin-bottom:18px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.pp-bar{flex:1;min-width:200px;height:12px;background:#eee7da;border-radius:99px;overflow:hidden}
+.pp-fill{height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--blue));border-radius:99px;transition:width .35s}
+.pp-num{font-weight:800;color:var(--navy);font-size:14px}
+.reset-btn{background:#fff;border:1.5px solid var(--red);color:var(--red);border-radius:8px;padding:6px 14px;font-size:13px;font-weight:700;cursor:pointer}
+.reset-btn:hover{background:var(--red);color:#fff}
+.pack-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.gcard{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px}
+.gcard h4{font-size:15px;color:var(--navy);display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:8px}
+.gcard h4 .gicon{width:9px;height:18px;border-radius:4px;background:var(--teal);display:inline-block;margin-right:8px;vertical-align:-3px}
+.gcard h4 .gcount{font-size:12px;background:#f2ede3;border-radius:99px;padding:2px 10px;color:var(--muted);white-space:nowrap}
+.gcard.done{outline:2px solid var(--green)}
+.gcard ul{list-style:none}
+.pitem{display:flex;flex-wrap:wrap;gap:1px 10px;padding:9px 2px;border-bottom:1px dashed var(--line);align-items:baseline}
+.pitem:last-child{border-bottom:none}
+.pitem label{display:flex;gap:10px;cursor:pointer;align-items:baseline;min-width:0}
+.pitem input{width:17px;height:17px;accent-color:var(--teal);flex:none;transform:translateY(3px);cursor:pointer}
+.pitem .pt{font-weight:700;font-size:13.8px}
+.pitem input:checked~.pt{color:var(--muted);text-decoration:line-through;font-weight:500}
+.pitem small{width:100%;color:var(--muted);font-size:12.3px;padding-left:27px;line-height:1.65}
+
+/* ============ 速查 ============ */
+.quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.site-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.site-chips a{font-size:12.5px;text-decoration:none;color:var(--blue);background:#eef5fa;border:1px solid #cfe2ef;border-radius:999px;padding:4px 12px}
+.site-chips a:hover{background:var(--blue);color:#fff}
+.chk-item{display:flex;gap:10px;padding:9px 2px;border-bottom:1px dashed var(--line);font-size:13.6px;align-items:baseline;cursor:pointer}
+.chk-item input{width:17px;height:17px;accent-color:var(--green);flex:none;transform:translateY(3px);cursor:pointer}
+.chk-item input:checked~span{color:var(--muted);text-decoration:line-through}
+
+footer{margin-top:56px;background:var(--navy);color:rgba(255,255,255,.75);padding:30px 0 34px;font-size:12.8px;line-height:1.9}
+footer b{color:#ffd98a}
+
+#backTop{position:fixed;right:22px;bottom:26px;width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;border:none;font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;box-shadow:0 4px 14px rgba(18,49,78,.3);z-index:60}
+#backTop.show{opacity:1;pointer-events:auto}
+
+@media(max-width:860px){
+  .city-grid{grid-template-columns:1fr 1fr}
+  .budget-strip{grid-template-columns:repeat(2,1fr)}
+  .alert-grid{grid-template-columns:1fr}
+  .tips-grid,.pack-grid,.quick-grid{grid-template-columns:1fr}
+  .hero h1{font-size:30px}
+}
+@media(max-width:520px){
+  .city-grid{grid-template-columns:1fr}
+  .hero h1{font-size:25px}
+  .rleg{min-width:52px}
+}
+/* ============ 景点导览卡 ============ */
+.spot-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.spot-card{background:#faf7f1;border:1px solid var(--line);border-radius:10px;padding:12px 15px}
+.spot-card h5{font-size:14px;color:var(--navy);margin-bottom:4px}
+.spot-card h5 span{font-weight:400;font-size:11.5px;color:var(--muted);margin-left:6px}
+.spot-card p{font-size:12.8px;line-height:1.72;color:#4d473e}
+.spot-card .sn{display:inline-block;font-size:11px;font-weight:800;color:#fff;background:var(--blue);border-radius:5px;padding:1px 8px;margin-right:8px;vertical-align:1px}
+.city-block.nice .spot-card .sn{background:var(--teal)}
+.city-block.bcn .spot-card .sn{background:var(--red)}
+.city-block.mad .spot-card .sn{background:#c98a12}
+.food-strip{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:12.8px;line-height:2.1}
+.food-strip b{color:var(--navy);margin-right:8px}
+.food-strip .fchip{display:inline-block;background:#fdf6e8;border:1px solid #f0e2c8;border-radius:999px;padding:2px 12px;margin:2px 4px 2px 0}
+/* 票务总览卡 */
+.ticket-flow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:20px}
+.tcard{background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:14px 16px;border-top:4px solid var(--navy);font-size:12.5px;line-height:1.7}
+.tcard b.tno{font-size:14px;color:var(--navy)}
+.tcard .tdate{color:var(--muted);font-size:11.5px}
+.tcard .troute{margin:6px 0;font-weight:600}
+.tcard .tmeta{color:var(--muted);font-size:11.8px}
+.tcard.warn{border-top-color:var(--red)}
+.tcard.warn::after{content:'历史准点率较低，预留弹性';display:block;margin-top:6px;font-size:11px;color:var(--red);font-weight:700}
+@media(max-width:860px){
+  .spot-grid{grid-template-columns:1fr}
+  .ticket-flow{grid-template-columns:1fr 1fr}
+}
+@media(max-width:520px){.ticket-flow{grid-template-columns:1fr}}
+
+@media print{
+  .navbar,#backTop,.countdown,.reset-btn,.day-nav,.print-btn{display:none!important}
+  body{background:#fff;font-size:12px}
+  .hero{padding:24px 0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  main section{padding:24px 0 6px}
+  .day-card,.cal-item,.tip-card,.gcard,.panel{break-inside:avoid;box-shadow:none;border:1px solid #ddd}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="container">
+    <div class="hero-tag">TRAVEL GUIDE · 2026</div>
+    <h1>西班牙 · 法国 12 日旅行攻略<small>巴黎 — 尼斯 — 巴塞罗那 — 马德里</small></h1>
+    <div class="hero-chips">
+      <span class="hchip">出行日期 <b>2026.09.12 — 09.23</b></span>
+      <span class="hchip">交通 <b>3 段飞行 + 1 段高铁</b></span>
+      <span class="hchip">住宿 <b>巴黎2晚 · 尼斯3晚 · 巴塞3晚 · 马德里2晚</b></span>
+      <span class="hchip">尼斯+1天 / 马德里−1天 <b>修订版</b></span>
+    </div>
+    <div class="countdown" id="cdBox">距出发还有 <b id="cd">--</b></div>
+
+    <div class="route">
+      <div class="rstop"><div class="rdot c-home">京</div><div class="rname">北京大兴</div><div class="rsub">9/12 · EY889</div></div>
+      <div class="rleg"><svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg><div class="rl2">中转阿布扎比<br>00:25–02:35</div></div>
+      <div class="rstop"><div class="rdot c-paris">黎</div><div class="rname">巴黎</div><div class="rsub">9/13–9/15 · 2晚</div></div>
+      <div class="rleg"><svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg><div class="rl2">TO7134 奥利T3<br>11:30–12:55</div></div>
+      <div class="rstop"><div class="rdot c-nice">斯</div><div class="rname">尼斯</div><div class="rsub">9/15–9/18 · 3晚</div></div>
+      <div class="rleg"><svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg><div class="rl2">VY1522 尼斯T1<br>17:25–18:50</div></div>
+      <div class="rstop"><div class="rdot c-bcn">萨</div><div class="rname">巴塞罗那</div><div class="rsub">9/18–9/21 · 3晚</div></div>
+      <div class="rleg"><svg viewBox="0 0 24 24"><path d="M12 2c-4.42 0-8 .5-8 4v9.5A3.5 3.5 0 0 0 7.5 19L6 20.5v.5h12v-.5L16.5 19a3.5 3.5 0 0 0 3.5-3.5V6c0-3.5-3.58-4-8-4zM7.5 17a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm3.5-7H6V6h5v4zm2 0V6h5v4h-5zm3.5 7a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/></svg><div class="rl2">AVE 03112<br>11:00–14:17</div></div>
+      <div class="rstop"><div class="rdot c-mad">马</div><div class="rname">马德里</div><div class="rsub">9/21–9/23 · 2晚</div></div>
+      <div class="rleg"><svg viewBox="0 0 24 24"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5l8 2.5z"/></svg><div class="rl2">HU728<br>重庆中转16.5h</div></div>
+      <div class="rstop"><div class="rdot c-home">京</div><div class="rname">北京</div><div class="rsub">9/23 · HU7268</div></div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= 关键提醒 ================= -->
+<div class="alerts">
+  <div class="container">
+    <div class="alert-grid">
+      <div class="alert-card red">
+        <h4>2026 高迪年 · 门票最抢手</h4>
+        圣家堂中央塔楼已竣工，以 <b>172.5 米</b>成为全球最高教堂，热度爆棚。高迪系列（圣家堂/桂尔公园/巴特罗/米拉）务必<b>最早、尽早</b>预订，详见下方预订日历。
+      </div>
+      <div class="alert-card blue">
+        <h4>闭馆日已避开 · 请勿改动这两天</h4>
+        卢浮宫<b>周二闭馆</b>（已排 9/14 周一）；索菲亚王后艺术中心<b>周二闭馆</b>（已排 9/21 周一傍晚，开放至 21:00）；普拉多全年开放，排 9/22 周二没有问题。
+      </div>
+      <div class="alert-card">
+        <h4>修订版行程 · 订票以新日期为准</h4>
+        尼斯增加 1 天（新增 9/17 埃兹+摩纳哥一日游），马德里压缩为 2 晚（9/21–9/23）。<b>巴塞罗那各景点日期已顺延一天</b>，订票前务必核对本文日期。
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= 导航 ================= -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="#overview">行程总览</a>
+    <a href="#tickets">门票预订</a>
+    <a href="#calendar">预订日历</a>
+    <a href="#daily">每日行程</a>
+    <a href="#tips">注意事项</a>
+    <a href="#packing">行李清单</a>
+    <a href="#quickref">实用速查</a>
+    <button class="print-btn" onclick="window.print()">打印 / 存PDF</button>
+  </div>
+</nav>
+
+<main>
+<!-- ================= 01 行程总览 ================= -->
+<section id="overview">
+  <div class="container">
+    <div class="sec-head"><span class="sec-no">01</span><h2>行程总览</h2></div>
+    <p class="sec-sub">2026 年 9 月 12 日 — 23 日 · 尼斯 3 晚 / 马德里 2 晚修订版 · 住宿与城市节奏一览</p>
+
+    <div class="city-grid">
+      <div class="city-card c-paris">
+        <h3>巴黎</h3><div class="en">Paris · France</div>
+        <div class="dates">9/13 — 9/15 · 2 晚</div>
+        <div class="stay">Hôtel Montcalm Paris（15 区）<br>9/13 入住 · 9/15 退房</div>
+        <div class="hl">埃菲尔铁塔 · 卢浮宫 · 巴黎圣母院 · 塞纳河游船 · 香榭丽舍 &amp; 凯旋门</div>
+      </div>
+      <div class="city-card c-nice">
+        <h3>尼斯</h3><div class="en">Nice · Côte d'Azur</div>
+        <div class="dates">9/15 — 9/18 · 3 晚</div>
+        <div class="stay">Airbnb「Les roses marines」<br>9/15 入住 · 9/18 退房（3 晚）</div>
+        <div class="hl">天使湾 · 老城 &amp; 萨莱亚市场 · 马蒂斯博物馆 · 埃兹小镇 + 摩纳哥一日游（新增）</div>
+      </div>
+      <div class="city-card c-bcn">
+        <h3>巴塞罗那</h3><div class="en">Barcelona · Spain</div>
+        <div class="dates">9/18 — 9/21 · 3 晚</div>
+        <div class="stay">Airbnb（L'Hospitalet 区，L9 地铁直达机场）<br>9/18 入住 · 9/21 退房（3 晚）</div>
+        <div class="hl">圣家堂 · 圣保罗医院 · 巴特罗之家 · 米拉之家 · 桂尔公园 · 哥特区</div>
+      </div>
+      <div class="city-card c-mad">
+        <h3>马德里</h3><div class="en">Madrid · Spain</div>
+        <div class="dates">9/21 — 9/23 · 2 晚</div>
+        <div class="stay">Airbnb（Apt. Begoña）<br>9/21 入住 · 9/23 退房（2 晚）</div>
+        <div class="hl">索菲亚王后艺术中心（周一晚）· 普拉多 · 丽池公园 · 德波神庙日落 · 弗拉门戈</div>
+      </div>
+    </div>
+
+    <div class="panel" style="padding:18px 22px;margin-bottom:14px">
+      <b style="color:var(--navy)">已确认票务信息（按订单核对无误）</b>
+      <div class="ticket-flow" style="margin-top:14px;margin-bottom:4px">
+        <div class="tcard">
+          <b class="tno">EY889 / EY31</b><div class="tdate">9/12 – 9/13 · 阿提哈德</div>
+          <div class="troute">北京大兴 → 巴黎CDG</div>
+          <div class="tmeta">19:40 起飞 · 阿布扎比中转（00:25–02:35，约2小时）· 07:55 抵 T1 · 两人同行</div>
+        </div>
+        <div class="tcard">
+          <b class="tno">TO7134 泛航</b><div class="tdate">9/15（二）· 出票完成</div>
+          <div class="troute">巴黎奥利 T3 → 尼斯 T2</div>
+          <div class="tmeta">11:30 – 12:55（1h25m）· 无餐食 · 历史准点率 64% · 建议提前 2.5–3 小时到</div>
+        </div>
+        <div class="tcard warn">
+          <b class="tno">VY1522 伏林</b><div class="tdate">9/18（五）</div>
+          <div class="troute">尼斯 T1 → 巴塞罗那 T1</div>
+          <div class="tmeta">17:25 – 18:50（1h25m）· 无餐食 · 历史准点率仅 34%，务必预留弹性</div>
+        </div>
+        <div class="tcard">
+          <b class="tno">AVE 03112</b><div class="tdate">9/21（一）· 直达 3h17m</div>
+          <div class="troute">巴塞罗那 Sants → 马德里 Atocha</div>
+          <div class="tmeta">11:00 – 14:17 · 0006 车厢 16C/16D · 标准座 Básico · 不可退票（改签费 ¥82 起）· 免费大件行李 30 寸 ×3</div>
+        </div>
+        <div class="tcard">
+          <b class="tno">HU728 / HU7268</b><div class="tdate">9/23（三）· 海航</div>
+          <div class="troute">马德里 → 重庆 → 北京</div>
+          <div class="tmeta">11:05 起飞（T1）· 重庆中转 16.5h（05:00–21:30）· 21:30 返京 · 预留 3 小时办退税</div>
+        </div>
+      </div>
+      <small style="color:var(--muted)">两段欧洲内陆航段均为廉航（泛航 Transavia / 伏林 Vueling），<b>基本票价通常不含托运行李</b>，请以订单详情中的行李额为准并提前线上值机；AVE 高铁票不可退票，改签需支付差价。</small>
+    </div>
+
+    <div class="panel">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th style="width:110px">日期</th><th style="width:120px">城市</th><th>主要安排</th><th style="width:220px">住宿</th></tr></thead>
+          <tbody>
+            <tr><td><b>9/12（六）</b></td><td>北京出发</td><td>19:40 乘阿提哈德航空 EY889 从大兴机场出发，阿布扎比中转过夜</td><td>机上过夜</td></tr>
+            <tr><td><b>9/13（日）</b></td><td>巴黎</td><td>07:55 抵 CDG；埃菲尔铁塔区域、香榭丽舍大街、凯旋门</td><td>Hôtel Montcalm Paris<span class="sub">9/13 入住 · 9/15 退房</span></td></tr>
+            <tr><td><b>9/14（一）</b></td><td>巴黎</td><td>卢浮宫、杜乐丽花园、巴黎圣母院与西岱岛、拉丁区、卢森堡公园、塞纳河游船</td><td>同上</td></tr>
+            <tr><td><b>9/15（二）</b></td><td>巴黎 → 尼斯</td><td>上午蒙帕纳斯区自由活动；TO7134（11:30–12:55）奥利 T3 → 尼斯 T2；尼斯老城、萨莱亚市场、城堡山、英国人漫步大道</td><td>尼斯 Airbnb（Les roses marines）<span class="sub">9/15 入住 · 9/18 退房（3 晚）</span></td></tr>
+            <tr><td><b>9/16（三）</b></td><td>尼斯</td><td>西米耶区、马蒂斯博物馆、古罗马遗址、俄罗斯东正教大教堂、海滨休闲</td><td>同上</td></tr>
+            <tr><td><b>9/17（四）</b></td><td>尼斯（周边一日游）</td><td><b>新增：</b>埃兹小镇（Èze）+ 摩纳哥半日，火车往返轻松可达</td><td>同上</td></tr>
+            <tr><td><b>9/18（五）</b></td><td>尼斯 → 巴塞罗那</td><td>白天完整一天：戛纳/昂蒂布半日游或尼斯海边休闲；VY1522（17:25–18:50）尼斯 T1 → 巴塞 T1；晚间兰布拉大道夜逛</td><td>巴塞罗那 Airbnb（L'Hospitalet）<span class="sub">9/18 入住 · 9/21 退房</span></td></tr>
+            <tr><td><b>9/19（六）</b></td><td>巴塞罗那</td><td>圣家堂、圣保罗医院、格拉西亚大道、巴特罗之家、米拉之家</td><td>同上</td></tr>
+            <tr><td><b>9/20（日）</b></td><td>巴塞罗那</td><td>桂尔公园、蒙锥克山、西班牙广场；晚餐、整理行李</td><td>同上</td></tr>
+            <tr><td><b>9/21（一）</b></td><td>巴塞罗那 → 马德里</td><td>AVE 03112 直达（11:00 Sants – 14:17 Atocha，3h17m）；太阳门、马约尔广场、圣米盖尔市场；傍晚索菲亚王后艺术中心（周一开放至 21:00）</td><td>马德里 Airbnb（Apt. Begoña）<span class="sub">9/21 入住 · 9/23 退房（2 晚）</span></td></tr>
+            <tr><td><b>9/22（二）</b></td><td>马德里</td><td>普拉多博物馆、丽池公园、水晶宫、阿尔卡拉门、德波神庙日落、格兰大道；晚间弗拉门戈演出</td><td>同上</td></tr>
+            <tr><td><b>9/23（三）</b></td><td>返程</td><td>出租车前往马德里机场；HU728（11:05）飞重庆，转 HU7268（21:30）返京</td><td>机上过夜</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="note-box">
+      <span class="nt">本次调整说明</span>尼斯增加 1 天（新增 9/17 埃兹+摩纳哥周边一日游），马德里压缩为 2 晚（9/21–9/23）。调整后马德里唯一的完整日是周二（9/22），而索菲亚王后艺术中心周二闭馆——因此把它安排到抵达日 9/21（周一）傍晚，当天开放至 21:00，刚好不冲突。巴塞罗那各景点日期相应顺延一天，<b>记得按新日期订票</b>。
+    </div>
+  </div>
+</section>
+
+<!-- ================= 02 门票预订 ================= -->
+<section id="tickets">
+  <div class="container">
+    <div class="sec-head"><span class="sec-no">02</span><h2>需要提前购票的景点（重点）</h2></div>
+    <p class="sec-sub">按「必须提前订 → 强烈建议 → 建议预订 → 免费」四档整理，标注价格与预订要点 · 门票均建议通过景点官网购买，第三方平台通常加价</p>
+
+    <div class="panel" style="padding:18px 22px">
+      <b style="color:var(--navy)">本次行程门票预算参考（成人票）</b>
+      <div class="budget-strip">
+        <div class="bcell"><div class="bv">€100–103</div><div class="bc">巴黎（4 处）</div></div>
+        <div class="bcell"><div class="bv">€16–35</div><div class="bc">尼斯及周边</div></div>
+        <div class="bcell"><div class="bv">€116–130+</div><div class="bc">巴塞罗那（5 处）</div></div>
+        <div class="bcell"><div class="bv">€57–91</div><div class="bc">马德里（含可选）</div></div>
+        <div class="bcell total"><div class="bv">≈ €290–360</div><div class="bc">合计 / 人（不含交通）</div></div>
+      </div>
+      <small style="color:var(--muted)">按上表下限估算；圣家堂选含塔楼票、弗拉门戈选好座位则按上限。不含市内交通、跨国高铁与购物。</small>
+    </div>
+
+    <!-- 巴黎 -->
+    <div class="city-block c-paris">
+      <h3>巴黎（9/13 – 9/15）</h3>
+      <div class="panel">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>景点</th><th>紧迫度</th><th>参考票价（成人）</th><th>预订要点</th></tr></thead>
+            <tbody>
+              <tr><td><b>卢浮宫</b><span class="sub">9/14（周一）</span></td><td><span class="badge b-must">必须预约</span></td><td>非欧洲区游客 <b>€32</b></td><td>所有人（含免票者）都必须在官网预约指定日期与时段。2026 年起非欧洲经济区游客票价为 €32（欧洲区 €22）。注意：卢浮宫<b>每周二闭馆</b>，你安排的是周一（9/14），没问题。预约时段指排队安检时段，旺季安检还要再排约 30 分钟。官网：ticketlouvre.fr</td></tr>
+              <tr><td><b>埃菲尔铁塔</b><span class="sub">9/13</span></td><td><span class="badge b-must">必须提前订</span></td><td>电梯登顶 <b>€36.70</b>；二层 €23.50；楼梯至二层 €14.80</td><td>官网提前 60 天放票（你的行程约 <b>7 月中旬放票</b>），旺季热门时段几分钟内售罄，<b>放票当天就要抢</b>。登顶票含所有楼层。楼梯票目前可现场买，但 2026/9/29 起楼梯票也需预约。官网：toureiffel.paris</td></tr>
+              <tr><td><b>凯旋门登顶</b><span class="sub">9/13</span></td><td><span class="badge b-rec">建议预订</span></td><td>约 <b>€16</b></td><td>可现场购票，但旺季排队较长，建议官网（paris-arc-de-triomphe.fr）提前买指定日期票。</td></tr>
+              <tr><td><b>塞纳河游船</b><span class="sub">9/14</span></td><td><span class="badge b-rec">建议预订</span></td><td>约 <b>€15–18</b></td><td>Bateaux Mouches / Bateaux Parisiens 等公司支持线上购票，价格比现场略低且免排队；建议选傍晚班次看落日与铁塔闪灯（整点闪 5 分钟）。</td></tr>
+              <tr><td><b>巴黎圣母院</b><span class="sub">9/14</span></td><td><span class="badge b-free">免费 · 建议预约</span></td><td>免费</td><td>重新开放后入内需在官网免费预约时段（也可现场排队，但队伍很长），建议提前几天约好。</td></tr>
+              <tr><td><b>蒙帕纳斯大厦观景台</b><span class="sub">9/15 上午（可选）</span></td><td><span class="badge b-free">可现场购票</span></td><td>约 <b>€20 上下</b></td><td>210 米、59 层 360° 俯瞰巴黎的唯一摩天楼观景台，就在 15 区酒店旁——赶飞机前的空档去看一眼巴黎全景非常划算。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <b style="color:var(--navy)">景点看点 · 快速导览</b>
+        <div class="spot-grid">
+          <div class="spot-card"><h5><span class="sn">1</span>埃菲尔铁塔 <span>Tour Eiffel</span></h5><p>1889 年为世界博览会而建，古斯塔夫·埃菲尔设计，高 330 米，曾保持全球最高建筑纪录 41 年。日落前后登顶视野最佳；天黑后每小时前 5 分钟两万盏金灯闪烁，是巴黎最浪漫的 5 分钟。</p></div>
+          <div class="spot-card"><h5><span class="sn">2</span>卢浮宫 <span>Musée du Louvre</span></h5><p>世界参观人数最多的博物馆，前身是 12 世纪防御城堡与法国王宫，收藏逾 50 万件。进门别排队拍照——直奔德农馆，按《蒙娜丽莎》→《胜利女神》→《断臂维纳斯》的顺序扫三宝，再回头看贝聿铭玻璃金字塔。</p></div>
+          <div class="spot-card"><h5><span class="sn">3</span>凯旋门 <span>Arc de Triomphe</span></h5><p>拿破仑 1806 年为纪念奥斯特里茨大捷下令修建，高 50 米，12 条大道在此呈星形放射。地下是无名烈士墓与长明火；登顶平台是俯瞰香榭丽舍与埃菲尔铁塔的经典机位。</p></div>
+          <div class="spot-card"><h5><span class="sn">4</span>巴黎圣母院 <span>Notre-Dame de Paris</span></h5><p>哥特式建筑的巅峰，1163 年动工、营造近两百年。2019 年大火后历时 5 年修复，2024 年 12 月重新开放。看点：西立面三座雕刻大门、南岸玫瑰花窗、塔尖下的全新内部空间。</p></div>
+          <div class="spot-card"><h5><span class="sn">5</span>杜乐丽花园 &amp; 协和广场 <span>Tuileries · Concorde</span></h5><p>16 世纪王后凯瑟琳·德·美第奇营建的法式园林，白砾石小径、雕塑与八角水池一路连向协和广场——法国大革命的历史舞台，中央方尖碑已有 3300 年历史。</p></div>
+          <div class="spot-card"><h5><span class="sn">6</span>拉丁区 &amp; 卢森堡公园 <span>Quartier Latin</span></h5><p>索邦大学所在的左岸知识分子街区，旧书店、咖啡馆与窄巷密布。卢森堡公园 1612 年建成，意大利式花圃、参议院宫与露天象棋摊，是巴黎人日常生活的浓缩。</p></div>
+          <div class="spot-card"><h5><span class="sn">7</span>塞纳河游船 <span>Bateaux Mouches</span></h5><p>卢浮宫至埃菲尔铁塔间的塞纳河两岸于 1991 年整体列入世界遗产。1 小时船程穿过 20 余座桥梁，看遍巴黎地标——傍晚班次一次收齐落日、夜灯与铁塔闪灯。</p></div>
+          <div class="spot-card"><h5><span class="sn">8</span>蒙帕纳斯大厦 <span>Tour Montparnasse</span></h5><p>巴黎市区唯一的摩天大楼（“丑归丑，风景第一”），59 层观景台 360° 俯瞰全城，晴天能望到 40 公里外的凡尔赛。离酒店步行可达，是 9/15 上午赶飞机前的最佳加餐。</p></div>
+        </div>
+        <div class="food-strip"><b>必吃美食</b><span class="fchip">可颂 &amp; 法棍早餐</span><span class="fchip">法式洋葱汤</span><span class="fchip">油封鸭 Confit de canard</span><span class="fchip">生蚝拼盘</span><span class="fchip">可丽饼 Crêpe</span><span class="fchip">马卡龙（Pierre Hermé / Ladurée）</span><span class="fchip">千层酥 Mille-feuille</span></div>
+      </div>
+
+    </div>
+
+    <!-- 尼斯 -->
+    <div class="city-block nice">
+      <h3>尼斯及周边（9/15 – 9/18）</h3>
+      <div class="panel">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>景点</th><th>紧迫度</th><th>参考票价</th><th>预订要点</th></tr></thead>
+            <tbody>
+              <tr><td><b>马蒂斯博物馆</b><span class="sub">9/16</span></td><td><span class="badge b-rec">建议预订</span></td><td>约 <b>€10</b></td><td>可现场购票，线上提前买可免排队；行前请在官网核实当周开放时间。</td></tr>
+              <tr><td><b>摩纳哥海洋博物馆</b><span class="sub">9/17（可选）</span></td><td><span class="badge b-rec">建议预订</span></td><td>约 <b>€19</b></td><td>若摩纳哥行程含海洋博物馆，旺季建议官网（musee-oceano.mc）提前购票；只看王宫广场、赌场外观则无需购票。</td></tr>
+              <tr><td><b>城堡山、老城、漫步大道、东正教大教堂、埃兹小镇</b></td><td><span class="badge b-free">无需购票</span></td><td>免费</td><td>均为开放景点；埃兹山顶植物园（Jardin Exotique）门票约 <b>€6</b> 可现场买。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <b style="color:var(--navy)">景点看点 · 快速导览</b>
+        <div class="spot-grid">
+          <div class="spot-card"><h5><span class="sn">1</span>尼斯老城 <span>Vieux Nice</span></h5><p>尼斯的发源地：赭黄与绯红墙面的巴洛克窄巷、百叶窗与晾衣绳，一路飘着 Socca 与香料的香气。萨莱亚广场市集清晨最热闹（鲜花/果蔬/特产，下午收摊），夜里有灯光下的酒吧露台。</p></div>
+          <div class="spot-card"><h5><span class="sn">2</span>城堡山 <span>Colline du Château</span></h5><p>公元前 350 年希腊人建城之地，如今是俯瞰天使湾的最佳观景台：一边是新月形的海湾白椅与蓝海，一边是老城红瓦屋顶。山顶有人工瀑布与古代教堂废墟——有免费电梯，不爬台阶。</p></div>
+          <div class="spot-card"><h5><span class="sn">3</span>英国人漫步大道 <span>Promenade des Anglais</span></h5><p>1822 年由英国流亡贵族出资修建而得名，7 公里的蔚蓝海岸线被称作“尼斯的客厅”。标志性的蓝色铁艺椅、成排棕榈树、滑板少年与落日——什么也不做地走一段，就是尼斯的正确打开方式。</p></div>
+          <div class="spot-card"><h5><span class="sn">4</span>西米耶区 · 古罗马遗址 <span>Cimiez</span></h5><p>罗马时代的 Cemenelum 城：公元 1–3 世纪的圆形剧场与浴场遗址免费开放，松树与橄榄树间非常适合慢逛。注意看脚下的马赛克地砖残迹——两千年前这里的浴场水汽缭绕。</p></div>
+          <div class="spot-card"><h5><span class="sn">5</span>马蒂斯博物馆 <span>Musée Matisse</span></h5><p>藏在橄榄树园中的热那亚式红瓦别墅，收藏马蒂斯晚年（定居尼斯）最完整的作品序列：油画、剪纸、雕塑与那件著名的蓝色裸体系列。展陈轻盈，1–1.5 小时刚好。</p></div>
+          <div class="spot-card"><h5><span class="sn">6</span>俄罗斯东正教大教堂 <span>Cathédrale Orthodoxe Russe</span></h5><p>1912 年落成，俄国境外最大的东正教堂之一，由沙皇尼古拉二世出资督建。六个洋葱头穹顶、艳丽色彩与满墙圣像壁画，恍如误入莫斯科郊外；入内注意着装与安静。</p></div>
+          <div class="spot-card"><h5><span class="sn">7</span>埃兹小镇 <span>Èze</span></h5><p>悬于 429 米绝壁之上的中世纪“鹰巢村”，石屋与迷宫窄巷保存完好。哲学家尼采常沿山径往返尼斯并在此构思《查拉图斯特拉如是说》——那条陡峭步道至今叫“尼采小径”。山顶热带植物园是蔚蓝海岸最经典的俯瞰点。</p></div>
+          <div class="spot-card"><h5><span class="sn">8</span>摩纳哥 <span>Monaco · Monte-Carlo</span></h5><p>世界第二小国（约 2 平方公里）：王宫广场每天 11:55 卫兵换岗；1863 年开业的蒙特卡洛赌场是《007》取景地；F1 摩纳哥大奖赛就在街头举行。海港的游艇森林与海洋博物馆（1910 年阿尔贝一世亲王创建）都值得停留。</p></div>
+          <div class="spot-card"><h5><span class="sn">9</span>戛纳 / 昂蒂布（9/18 备选半日）<span>Cannes · Antibes</span></h5><p>昂蒂布（火车 20 分钟）：毕加索博物馆所在的中世纪老城+沃邦海港；戛纳（火车 30 分钟）：影节宫红毯、名店大道与 Suquet 老城山。两者选一，下午即回。</p></div>
+          <div class="spot-card"><h5><span class="sn">10</span>尼斯海滩与天使湾 <span>Baie des Anges</span></h5><p>尼斯的海滩是鹅卵石滩——踩上去硌脚但水色极美。带沙滩垫或租躺椅；清晨看蔚蓝海面的柔光，傍晚看“天使湾”由金转蓝的渐变，是全程最松弛的时刻。</p></div>
+        </div>
+        <div class="food-strip"><b>必吃美食</b><span class="fchip">Socca 鹰嘴豆煎饼</span><span class="fchip">尼斯沙拉 Salade Niçoise</span><span class="fchip">Pissaladière 洋葱鳀鱼塔</span><span class="fchip">白酒煮海鲜花蛤</span><span class="fchip">Fenocchio 老字号冰淇淋</span><span class="fchip">market 鲜榨橙汁</span></div>
+      </div>
+
+    </div>
+
+    <!-- 巴塞罗那 -->
+    <div class="city-block bcn">
+      <h3>巴塞罗那（9/18 – 9/21）· 日期已顺延一天</h3>
+      <div class="panel">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>景点</th><th>紧迫度</th><th>参考票价（成人）</th><th>预订要点</th></tr></thead>
+            <tbody>
+              <tr><td><b>圣家堂</b><span class="sub">9/19（周六）</span></td><td><span class="badge b-must">必须提前订</span></td><td>约 <b>€26 起</b>（含塔楼 €40+）</td><td>全程分时预约制，基本不接受现场购票；2026 高迪年热度爆棚，建议<b>提前 1 个月</b>在官网（sagradafamilia.org）抢票。选<b>上午场次</b>光线最好。</td></tr>
+              <tr><td><b>桂尔公园</b><span class="sub">9/20（周日）</span></td><td><span class="badge b-must">必须提前订</span></td><td>约 <b>€10</b></td><td>核心 monumental 区分时限流，每时段名额有限，旺季提前数天即售罄；你安排在<b>周日，人流更大，更要早订</b>。官网：parkguell.barcelona（国内访问不畅，可落地后或用第三方平台购买）。</td></tr>
+              <tr><td><b>巴特罗之家</b><span class="sub">9/19</span></td><td><span class="badge b-strong">强烈建议</span></td><td>约 <b>€35 起</b></td><td>分时入场，官网（casabatllo.es）提前购票有折扣；可选含 AR 导览的票档。</td></tr>
+              <tr><td><b>米拉之家</b><span class="sub">9/19</span></td><td><span class="badge b-strong">强烈建议</span></td><td>约 <b>€28 起</b></td><td>分时入场，官网（lapedrera.com）提前购票；屋顶露台是拍巴塞罗那全景的最佳机位之一，建议选<b>傍晚前场次</b>。</td></tr>
+              <tr><td><b>圣保罗医院</b><span class="sub">9/19</span></td><td><span class="badge b-rec">建议预订</span></td><td>约 <b>€17</b></td><td>可现场购票，线上买免排队；距圣家堂步行约 10 分钟，适合连游。</td></tr>
+              <tr><td><b>哥特区、兰布拉大道、博盖利亚市场、蒙锥克山</b></td><td><span class="badge b-free">无需购票</span></td><td>免费</td><td>开放区域；兰布拉大道注意防盗（见第五章）。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <b style="color:var(--navy)">景点看点 · 快速导览（高迪作品均为世界文化遗产）</b>
+        <div class="spot-grid">
+          <div class="spot-card"><h5><span class="sn">1</span>圣家堂 <span>Sagrada Família</span></h5><p>高迪倾注 43 年心血的毕生之作，1882 年动工至今。2026 年（高迪逝世 100 周年）中央塔楼以 172.5 米落成，成为全球最高教堂。内部是石头的彩色森林：树状立柱撑起万花筒般的彩窗。上午从东侧受难面进入时，蓝绿冷光最梦幻。务必按预约时段提前 15 分钟到。</p></div>
+          <div class="spot-card"><h5><span class="sn">2</span>圣保罗医院 <span>Sant Pau</span></h5><p>与圣家堂同代的建筑师蒙塔内尔的代表作：20 座彩色穹顶亭楼以地下连廊相通，是一座“治愈系”医院的传奇——作为真正运作的医院用到 2009 年。1997 年列入世界遗产；游客稀少、马赛克花园随手出片。</p></div>
+          <div class="spot-card"><h5><span class="sn">3</span>巴特罗之家 <span>Casa Batlló</span></h5><p>1904 年高迪改造的海洋幻境：整座房子没有一条直线，龙脊般的彩色鳞片屋顶源自圣乔治屠龙传说，中庭蓝瓷由浅入深确保每层采光均等。AR 导览值得加购，天台可近观龙背鳞片。</p></div>
+          <div class="spot-card"><h5><span class="sn">4</span>米拉之家 <span>Casa Milà · La Pedrera</span></h5><p>“采石场”——格拉西亚大道的视觉焦点：波浪形石墙立面、锻铁花瓣阳台。最大看点是屋顶：28 座被士兵、骑士与蜗牛附体的烟囱雕塑，配上 360° 城市全景，日落时段最动人。</p></div>
+          <div class="spot-card"><h5><span class="sn">5</span>桂尔公园 <span>Park Güell</span></h5><p>高迪为实业家奎尔规划的花园城市（最终只建成 2 座住宅）：世界最长的马赛克波浪长椅、彩色碎瓷蜥蜴、百柱厅与童话门房。从山丘平台远眺地中海与整座城市，是巴塞最著名的合影点。核心区严格分时限流。</p></div>
+          <div class="spot-card"><h5><span class="sn">6</span>哥特区 <span>Barri Gòtic</span></h5><p>两千年前罗马殖民城的旧址：中世纪窄巷、国王广场、大教堂回廊里养着 13 只白鹅（传说对应圣女欧拉利娅的年龄）。黄昏到夜里灯光昏黄、吉他声起，是整座城市最有味道的步行区。</p></div>
+          <div class="spot-card"><h5><span class="sn">7</span>兰布拉大道 &amp; 博盖利亚市场 <span>La Rambla · Boqueria</span></h5><p>Rambla 意为“河床”——它真是中世纪的排水道，如今 1.2 公里铺满街头艺人、花摊与鸽群。博盖利亚市场 1840 年开市、被誉为欧洲最美市场：鲜榨果汁 €1–2 一杯、火腿现切、tapas 吧沿通道排开。</p></div>
+          <div class="spot-card"><h5><span class="sn">8</span>蒙锥克山 <span>Montjuïc</span></h5><p>173 米的“犹太山”，1992 年奥运会主场区：缆车登顶看海港，MNAC 国家艺术博物馆藏有世界最好的罗马式壁画，其阶梯平台是免费的城市日落机位。山脚的魔幻喷泉建于 1929 年世博会，夜场配乐灯光秀（排期行前查）。</p></div>
+          <div class="spot-card"><h5><span class="sn">9</span>加泰罗尼亚广场 &amp; 西班牙广场 <span>Plaça Catalunya · Espanya</span></h5><p>加泰罗尼亚广场是新旧城区的分界点与城市零点，鸽子与喷泉环绕；西班牙广场则是 1929 年世博会的门户，威尼斯塔与魔幻喷泉的中轴线起点，Arenas 老斗牛场改造的商场可登顶俯瞰。</p></div>
+        </div>
+        <div class="food-strip"><b>必吃美食</b><span class="fchip">Pan con tomate 番茄面包</span><span class="fchip">各式 Tapas</span><span class="fchip">海鲜饭 Paella（多为午餐供应）</span><span class="fchip">墨鱼汁饭 Arroz negro</span><span class="fchip">伊比利亚火腿现切</span><span class="fchip">博盖利亚鲜榨果汁</span><span class="fchip">Crema Catalana 焦糖布丁</span><span class="fchip">Cava 起泡酒</span></div>
+      </div>
+
+    </div>
+
+    <!-- 马德里 -->
+    <div class="city-block mad">
+      <h3>马德里（9/21 – 9/23）· 压缩为 2 晚</h3>
+      <div class="panel">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>景点</th><th>紧迫度</th><th>参考票价（成人）</th><th>预订要点</th></tr></thead>
+            <tbody>
+              <tr><td><b>索菲亚王后艺术中心</b><span class="sub">9/21 傍晚</span></td><td><span class="badge b-rec">建议预订</span></td><td>约 <b>€12</b></td><td>镇馆之宝毕加索<b>《格尔尼卡》</b>在此。每周二闭馆，而你在马德里的完整日 9/22 正是周二——因此安排在抵达日 9/21（周一）傍晚前往，当天开放至 21:00。</td></tr>
+              <tr><td><b>普拉多博物馆</b><span class="sub">9/22</span></td><td><span class="badge b-strong">强烈建议</span></td><td>约 <b>€15</b></td><td>全年每天开放，周二去没问题。官网（museodelprado.es）提前购票免排队；每日闭馆前 2 小时免费入场（需排队，人很多）。</td></tr>
+              <tr><td><b>马德里王宫</b><span class="sub">9/21（可选）</span></td><td><span class="badge b-rec">建议预订</span></td><td>约 <b>€14</b></td><td>若仅外观游览无需购票；如入内参观，建议官网（patrimonionacional.es）提前买免排队票。</td></tr>
+              <tr><td><b>弗拉门戈演出</b><span class="sub">9/22 晚</span></td><td><span class="badge b-must">必须提前订</span></td><td>约 <b>€30–50</b></td><td>热门小剧场（如 Corral de la Morería、Cardamomo）座位有限，旺季提前数天售罄，建议尽早在线订位，可选含晚餐档。</td></tr>
+              <tr><td><b>丽池公园、水晶宫、德波神庙、各广场</b></td><td><span class="badge b-free">无需购票</span></td><td>免费</td><td>德波神庙日落时分最美，建议傍晚前往。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="panel">
+        <b style="color:var(--navy)">景点看点 · 快速导览</b>
+        <div class="spot-grid">
+          <div class="spot-card"><h5><span class="sn">1</span>索菲亚王后艺术中心 <span>Reina Sofía</span></h5><p>1992 年开馆的西班牙国家现当代美术馆。镇馆之宝是毕加索 1937 年的巨作《格尔尼卡》——以灰黑白三色控诉内战轰炸，真迹宽 7.8 米、扑面而来（藏于 205/206 厅）；达利与米罗的核心作品同场展出。</p></div>
+          <div class="spot-card"><h5><span class="sn">2</span>普拉多博物馆 <span>Museo del Prado</span></h5><p>1819 年开馆，与卢浮宫并列的古典绘画圣殿：委拉斯开兹《宫娥》、戈雅《1808 年 5 月 3 日》与《裸体的玛哈》、博斯《人间乐园》、鲁本斯与提香全阵容。进门直奔镇馆厅，预留 3 小时；闭馆前 2 小时免费但人山人海。</p></div>
+          <div class="spot-card"><h5><span class="sn">3</span>太阳门广场 <span>Puerta del Sol</span></h5><p>西班牙公路网的“零公里”起点，也是马德里市徽“熊抱杨莓树”雕像所在地。跨年夜人们在此聚齐吃 12 颗葡萄迎新的传统就从这里的钟楼开始——白天人多注意钱包。</p></div>
+          <div class="spot-card"><h5><span class="sn">4</span>马约尔广场 <span>Plaza Mayor</span></h5><p>1619 年菲利普三世时期的红墙拱廊广场，400 年间办过斗牛、审判、加冕与宗教裁判所火刑，如今是满座露天咖啡座与街头画家的市民客厅，菲利普三世骑马像居中。</p></div>
+          <div class="spot-card"><h5><span class="sn">5</span>圣米盖尔市场 <span>Mercado de San Miguel</span></h5><p>1916 年的铸铁与玻璃老建筑，如今是马德里小吃的精华浓缩地：海胆小串、Gilda 酒签小食、现切火腿、Sangria——傍晚前后最热闹，一站吃遍。</p></div>
+          <div class="spot-card"><h5><span class="sn">6</span>丽池公园 &amp; 水晶宫 <span>Retiro · Palacio de Cristal</span></h5><p>1630 年起的哈布斯堡王家园林，125 公顷的城市绿肺：人工湖上划船、玫瑰园散步，1887 年铁与玻璃铸成的水晶宫浮在小湖上，像一颗透光的糖果（现装置艺术展厅）。</p></div>
+          <div class="spot-card"><h5><span class="sn">7</span>德波神庙 <span>Templo de Debod</span></h5><p>公元前 2 世纪的埃及神庙——1968 年埃及为感谢西班牙参与阿斯旺古迹拯救而整体赠送，按原样重建于山头水池之上。双拱门+水面倒影+落日，是马德里公认的日落第一名场面。</p></div>
+          <div class="spot-card"><h5><span class="sn">8</span>马德里王宫 <span>Palacio Real</span></h5><p>1738–1755 年波旁王朝官邸，3418 个房间，西欧现存最大王宫：王座厅的天鹅绒与镜厅、皇家军械库、斯特拉迪瓦里提琴收藏。如今仅用于国事典礼；对面是阿尔穆德娜大教堂。</p></div>
+          <div class="spot-card"><h5><span class="sn">9</span>格兰大道 &amp; 阿尔卡拉门 <span>Gran Vía · Puerta de Alcalá</span></h5><p>1910–1929 年凿建的“马德里百老汇”：剧院、霓虹与百货连绵 1.3 公里，从 Callao 广场回望夜景最好；阿尔卡拉门是 1778 年的新古典凯旋门，丽池公园的西大门面。</p></div>
+          <div class="spot-card"><h5><span class="sn">10</span>弗拉门戈之夜 <span>Flamenco</span></h5><p>弗拉门戈生于安达卢西亚的吉普赛社群——歌、舞、吉他三位一体，被列入人类非遗。小剧场（tablao）里 3 米内看舞者跺踏与汗水，比大剧院震撼得多；Corral de la Morería、Cardamomo 都是名场。</p></div>
+        </div>
+        <div class="food-strip"><b>必吃美食</b><span class="fchip">Churros 蘸热巧克力（San Ginés，1894 年老店）</span><span class="fchip">鱿鱼三明治 Bocadillo de calamares（太阳门经典）</span><span class="fchip">马德里炖菜 Cocido</span><span class="fchip">土豆蛋饼 Tortilla</span><span class="fchip">Tinto de verano 桑格利亚</span><span class="fchip">火腿 Chiprés 组合</span></div>
+      </div>
+
+    </div>
+
+    <div class="note-box red">
+      <span class="nt">行程压缩后的取舍提醒</span>马德里只剩一个完整日（9/22 周二）。普拉多周二正常开放，索菲亚周二闭馆、已挪到 9/21 傍晚，两大馆均可保留；原行程中的「萨巴蒂尼花园 + 格兰大道购物」时间较紧，可视体力取舍。若你对《格尔尼卡》兴趣一般，也可放弃索菲亚，把 9/21 下午留给王宫入内参观。
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 预订日历 ================= -->
+<section id="calendar">
+  <div class="container">
+    <div class="sec-head"><span class="sec-no">03</span><h2>门票预订时间表</h2></div>
+    <p class="sec-sub">各景点放票 / 售罄节奏不同，按下面时间点设好提醒，逐一搞定（日期已按新行程更新）</p>
+
+    <div class="cal-tl">
+      <div class="cal-item">
+        <span class="cal-when">现在 — 8 月上旬</span>
+        <h4>圣家堂（9/19）+ 桂尔公园（9/20）</h4>
+        <p>2026 高迪年最抢手，建议<b>提前 1 个月以上</b>；圣家堂选上午场次；桂尔公园是周日，名额更紧。</p>
+      </div>
+      <div class="cal-item">
+        <span class="cal-when">7 月 15 日前后</span>
+        <h4>埃菲尔铁塔登顶（9/13）</h4>
+        <p>官网提前 60 天放票，<b>放票当天抢</b>；若售罄，临行前 24–48 小时常有退票放出，勤刷新。</p>
+      </div>
+      <div class="cal-item">
+        <span class="cal-when">8 月中旬</span>
+        <h4>卢浮宫（9/14）+ 弗拉门戈演出（9/22）</h4>
+        <p>卢浮宫选 <b>9:00–9:30 最早时段</b>；弗拉门戈订 9/22 晚场次。</p>
+      </div>
+      <div class="cal-item">
+        <span class="cal-when">8 月下旬</span>
+        <h4>巴特罗之家、米拉之家（9/19）+ 巴黎圣母院免费时段（9/14）</h4>
+        <p>巴特罗 / 米拉官网早鸟有折扣；圣母院免费但需预约。</p>
+      </div>
+      <div class="cal-item">
+        <span class="cal-when">9 月上旬（出发前）</span>
+        <h4>塞纳河游船、普拉多（9/22）、索菲亚（9/21）、马德里王宫、圣保罗医院、马蒂斯博物馆、摩纳哥海洋博物馆、凯旋门、蒙帕纳斯大厦（可选）</h4>
+        <p>都不紧张，出发前一周统一买好，<b>把电子票截图存入手机离线相册</b>。</p>
+      </div>
+    </div>
+
+    <div class="note-box blue">
+      <span class="nt">购票渠道优先级</span>景点官网 &gt; 官方合作平台（Tiqets / GetYourGuide / Klook）&gt; 现场购票。官网票价最低；第三方「免排队票」常有 30%–100% 加价，仅在官网售罄时考虑。
+    </div>
+    <div class="note-box blue">
+      <span class="nt">支付与网络</span>部分西班牙景点官网（如桂尔公园）在国内访问困难，可挂代理或落地后再订；境外网站购票请准备支持外币的 Visa / Mastercard 信用卡。
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 每日行程 ================= -->
+<section id="daily">
+  <div class="container">
+    <div class="sec-head"><span class="sec-no">04</span><h2>每日行程详解（D1 – D12）</h2></div>
+    <p class="sec-sub">在原行程基础上细化为建议时间线（弹性执行即可），并附当日贴士与美食提示</p>
+
+    <div class="day-nav">
+      <a href="#d1">D1 9/12</a><a href="#d2">D2 9/13</a><a href="#d3">D3 9/14</a><a href="#d4">D4 9/15</a><a href="#d5">D5 9/16</a><a href="#d6">D6 9/17</a><a href="#d7">D7 9/18</a><a href="#d8">D8 9/19</a><a href="#d9">D9 9/20</a><a href="#d10">D10 9/21</a><a href="#d11">D11 9/22</a><a href="#d12">D12 9/23</a>
+    </div>
+
+    <!-- D1 -->
+    <div class="day-card c-fly" id="d1">
+      <div class="day-head">
+        <div class="day-num"><div class="dn">D1</div><div class="dd">9/12 周六</div></div>
+        <h3>北京 → 阿布扎比（中转）</h3><span class="dtag">机上过夜</span>
+      </div>
+      <div class="day-body">
+        <div class="tl">
+          <div class="tl-item"><span class="tl-time">16:30</span>抵达北京大兴机场（国际航班建议提前 3 小时值机）</div>
+          <div class="tl-item"><span class="tl-time">19:40</span>EY889 起飞，次日 00:25 抵阿布扎比</div>
+          <div class="tl-item"><span class="tl-time">00:25–02:35</span>阿布扎比中转（约 2 小时，注意看好登机口）</div>
+        </div>
+        <div class="tip-box"><span class="tt">贴士</span>EY889 为红眼航班，登机后启用「长途飞行舒适包」（U 型枕、眼罩、耳塞）；充电宝务必随身登机。</div>
+      </div>
+    </div>
+
+    <!-- D2 -->
+    <div class="day-card c-paris" id="d2">
+      <div class="day-head">
+        <div class="day-num"><div class="dn">D2</div><div class="dd">9/13 周日</div></div>
+        <h3>阿布扎比 → 巴黎 · 抵达 + 倒时差</h3><span class="dtag">入住 Hôtel Montcalm</span>
+      </div>
+      <div class="day-body">
+        <div class="tl">
+          <div class="tl-item"><span class="tl-time">02:35</span>EY31 起飞，07:55 抵巴黎 CDG T1</div>
+          <div class="tl-item"><span class="tl-time">上午</span>乘 RER B 线或出租车进城（约 1 小时），酒店（15 区 Hôtel Montcalm）寄存行李</div>
+          <div class="tl-item"><span class="tl-time">14:00</span>埃菲尔铁塔（按预约时段登塔）</div>
+          <div class="tl-item"><span class="tl-time">16:30</span>塞纳河畔步行 → 香榭丽舍大街</div>
+          <div class="tl-item"><span class="tl-time">18:30</span>凯旋门登顶看日落（9 月中旬巴黎日落约 20:00 后）</div>
+          <div class="tl-item"><span class="tl-time">21:00 后</span>战神广场草坪看铁塔整点闪灯（免费，每次 5 分钟）</div>
+        </div>
+        <div class="tip-box"><span class="tt">贴士</span>倒时差日行程别排太满；铁塔登顶票 7 月 15 日前后开抢，现在还没订的抓紧查退票。</div>
+        <div class="food-line"><span class="fl">今日美食</span>酒店周边咖啡馆可颂配咖啡；香街上找一家传统 bistro 用晚餐。</div>
+      </div>
+    </div>
+
+    <!-- D3 -->
+    <div class="day-card c-paris" id="d3">
+      <div class="day-head">
+        <div class="day-num"><div class="dn">D3</div><div class="dd">9/14 周一</div></div>
+        <h3>巴黎博物馆日</h3><span class="dtag">需票：卢浮宫 · 圣母院 · 游船</span>
+      </div>
+      <div class="day-body">
+        <div class="tl">
+          <div class="tl-item"><span class="tl-time">09:00</span>卢浮宫（按预约时段入场，旺季安检再排约 30 分钟；建议直奔德农馆：蒙娜丽莎、胜利女神、自由引导人民，预留 3–4 小时）</div>
+          <div class="tl-item"><span class="tl-time">13:00</span>出馆即是杜乐丽花园，沿花园步行至协和广场方向</div>
+          <div class="tl-item"><span class="tl-time">15:00</span>过新桥到西岱岛看巴黎圣母院（按预约时段入内）</div>
+          <div class="tl-item"><span class="tl-time">17:30</span>拉丁区晚餐</div>
+          <div class="tl-item"><span class="tl-time">19:00</span>卢森堡公园散步</div>
+          <div class="tl-item"><span class="tl-time">19:30–20:30</span>塞纳河游船（建议此班次，可同时看落日与夜景）</div>
+        </div>
+        <div class="tip-box"><span class="tt">贴士</span>卢浮宫周二闭馆、今天周一正好开放；游船傍晚班次记得核对铁塔整点闪灯时间。</div>
+        <div class="food-line"><span class="fl">今日美食</span>拉丁区平价 bistro：油封鸭、法式洋葱汤、可丽饼。</div>
+      </div>
+    </div>
+
+    <!-- D4 -->
+    <div class="day-card c-nice" id="d4">
+      <div class="day-head">
+        <div class="day-num"><div class="dn">D4</div><div class="dd">9/15 周二</div></div>
+        <h3>巴黎 → 尼斯 · 初见蔚蓝海岸</h3><span class="dtag">TO7134 奥利T3 11:30</span>
+      </div>
+      <div class="day-body">
+        <div class="tl">
+          <div class="tl-item"><span class="tl-time">08:30</span>早餐后退房整理行李（可寄存酒店再回来取，或随身带走）</div>
+          <div class="tl-item"><span class="tl-time">09:00</span>酒店周边自由活动：蒙帕纳斯大厦观景台看巴黎全景（约 €20，步行可达，可选）或拉丁区咖啡馆慢生活</div>
+          <div class="tl-item"><span class="tl-time">10:45</span>出发去奥利机场：<b>地铁 14 号线直达 Orly 3</b>（约 30–40 分钟）或打车 20–30 分钟；泛航在 T3</div>
+          <div class="tl-item"><span class="tl-time">11:30–12:55</span>TO7134 飞尼斯（<b>无餐食</b>，登机前吃点东西；值机关闸早，别踩点）</div>
+          <div class="tl-item"><span class="tl-time">13:30</span>尼斯 T2 抵达，乘 Tram 2 电车约 20 分钟进市区，入住 / 寄存：Les roses marines（9/15–9/18，3 晚）</div>
+          <div class="tl-item"><span class="tl-time">14:30</span>尼斯老城（彩色小巷）→ 萨莱亚市场（市集下午收摊，先逛）</div>
+          <div class="tl-item"><span class="tl-time">16:30</span>城堡山俯瞰天使湾（有免费电梯）</div>
+          <div class="tl-item"><span class="tl-time">18:00</span>英国人漫步大道看海、看日落</div>
+        </div>
+        <div class="tip-box"><span class="tt">贴士</span>航班改到下午后，巴黎多了半天——正好用来补蒙帕纳斯大厦或从容早餐，不用再摸黑赶 CDG 早班机。奥利机场值机柜臺起飞前 45 分钟关闭。</div>
+        <div class="food-line"><span class="fl">今日美食</span>尼斯特色 Socca（鹰嘴豆煎饼）、海鲜花蛤，萨莱亚市场周边小吃最多。</div>
+      </div>
+    </div>
+
+    <!-- D5 -->
+    <div class="day-card c-nice" id="d5">
+      <div class="day-head">
+        <div class="day-num"><div class="dn">D5</div><div class="dd">9/16 周三</div></div>
+        <h3>尼斯慢游 · 艺术与古罗马</h3><span class="dtag">需票：马蒂斯博物馆</span>
+      </div>
+      <div class="day-body">
+        <div class="tl">
+          <div class="tl-item"><span class="tl-time">09:30</span>乘 5 路 / 15 路公交上西米耶区</div>
+          <div class="tl-item"><span class="tl-time">10:00</span>马蒂斯博物馆（约 €10，线上购票免排队）</div>
+          <div class="tl-item"><span class="tl-time">11:30</span>古罗马遗址联游（圆形剧场、浴场）</div>
+          <div class="tl-item"><span class="tl-time">13:00</span>午餐后顺路看圣尼古拉俄罗斯东正教大教堂（洋葱头穹顶，入内注意着装）</div>
+          <div class="tl-item"><span class="tl-time">17:00</span>回漫步大道晒太阳、踩鹅卵石海滩（尼斯为石滩，建议带沙滩垫或租躺椅）</div>
+        </div>
+        <div class="tip-box"><span class="tt">贴士</span>今天节奏放慢，为明天埃兹+摩纳哥一日游储备体力；行前核对马蒂斯博物馆当周开放时间。</div>
+        <div class="food-line"><span class="fl">今日美食</span>尼斯沙拉（Salade Niçoise）、SOCACA 老城店或海边餐厅晚餐。</div>
+      </div>
+    </div>
+
+    <!-- D6 -->
+    <div class="day-card c-nice" id="d6">
+      <div class="day-head">
+        <div class="day-num"><div class="dn">D6</div><div class="dd">9/17 周四</div></div>
+        <h3>新增：埃兹小镇 + 摩纳哥一日游</h3><span class="dtag">护照原件随身 · 需票：植物园/海洋馆</span>
+      </div>
+      <div class="day-body">
+        <div class="tl">
+          <div class="tl-item"><span class="tl-time">08:30</span>尼斯乘公交 82 路或打车前往埃兹（班次少，上午出行请查时刻表）</div>
+          <div class="tl-item"><span class="tl-time">09:30–12:00</span>埃兹（Èze）——悬崖上的中世纪石头小镇；山顶热带植物园（约 €6）俯瞰地中海全景，是蔚蓝海岸最出片的地方；预留 2–3 小时</div>
+          <div class="tl-item"><span class="tl-time">12:30</span>从埃兹乘 112 路公交或下山到 Èze-sur-Mer 火车站去摩纳哥（约 20 分钟）</div>
+          <div class="tl-item"><span class="tl-time">13:30</span>王宫广场（11:55 卫兵换岗，赶不上可看外观）、蒙特卡洛赌场与大赌场广场、海港看游艇</div>
+          <div class="tl-item"><span class="tl-time">15:30</span>海洋博物馆（约 €19）感兴趣可入内</div>
+          <div class="tl-item"><span class="tl-time">18:00</span>乘火车回尼斯（约 20 分钟，班次密集，SNCF 现场购票即可，无需提前订）</div>
+        </div>
+        <div class="tip-box"><span class="tt">贴士</span>摩纳哥非申根签约国，但经由法国往来等同申根区内流动，<b>护照原件随身</b>（赌场入内也需查验）；多数手机漫游套餐包含摩纳哥，出发前确认。<b>备选方案：</b>不想出境可改为昂蒂布（Antibes）或戛纳半日 + 尼斯海边休闲。</div>
+        <div class="food-line"><span class="fl">今日美食</span>埃兹小镇山景餐厅午餐；摩纳哥海港旁咖啡小坐。</div>
+      </div>
+    </div>
+
+    <!-- D7 -->
+    <div class="day-card c-bcn" id="d7">
+      <div class="day-head">
+        <div class="day-num"><div class="dn">D7</div><div class="dd">9/18 周五</div></div>
+        <h3>尼斯完整一天 → 傍晚飞巴塞罗那</h3><span class="dtag">VY1522 尼斯T1 17:25</span>
+      </div>
+      <div class="day-body">
+        <div class="tl">
+          <div class="tl-item"><span class="tl-time">08:30</span>早餐后退房、行李寄存酒店前台（傍晚取）</div>
+          <div class="tl-item"><span class="tl-time">09:00</span><b>方案 A（推荐）</b>：尼斯站乘 TER 火车去<b>昂蒂布</b>（20 分钟）或<b>戛纳</b>（30 分钟）半日游；13:00 前回尼斯</div>
+          <div class="tl-item"><span class="tl-time">09:00</span><b>方案 B（松弛版）</b>：睡到自然醒，漫步大道晒太阳、老城收尾买手信、Fenocchio 来一支冰淇淋</div>
+          <div class="tl-item"><span class="tl-time">13:00</span>午餐 + 海边最后散步</div>
+          <div class="tl-item"><span class="tl-time">14:45</span>回酒店取行李，乘 Tram 2 电车至尼斯机场 T1（约 20 分钟，14:50 前到机场较稳）</div>
+          <div class="tl-item"><span class="tl-time">17:25–18:50</span>VY1522 飞巴塞罗那 T1（<b>历史准点率仅 34%，今天是弹性日，别排死行程</b>）</div>
+          <div class="tl-item"><span class="tl-time">19:30</span>T1 乘 L9 Sud 地铁到 L'Hospitalet 住宿附近，办理入住（9/18–9/21，3 晚）</div>
+          <div class="tl-item"><span class="tl-time">21:00</span>夜逛兰布拉大道（灯光下别有氛围）→ 哥特区巷弄夜景 → tapas 晚餐</div>
+        </div>
+        <div class="tip-box"><span class="tt">贴士</span>航班后移是好消息：尼斯多出<b>完整一天</b>。VY1522 历史准点率仅 34%，若延误，哥特区夜逛顺延即可，今晚无硬性预约。伏林为廉航，<b>行李额请核对订单</b>（基本票价可能不含托运），并提前线上值机。</div>
+        <div class="food-line"><span class="fl">今日美食</span>中午尼斯告别餐：Socca 或花蛤锅；抵达巴塞后夜宵来一顿博盖利亚周边的 late tapas。</div>
+      </div>
+    </div>
+
+    <!-- D8 -->
+    <div class="day-card c-bcn" id="d8">
+      <div class="day-head">
+        <div class="day-num"><div class="dn">D8</div><div class="dd">9/19 周六</div></div>
+        <h3>高迪建筑日 + 老城白天场</h3><span class="dtag">需票：圣家堂 · 圣保罗 · 巴特罗 · 米拉</span>
+      </div>
+      <div class="day-body">
+        <div class="tl">
+          <div class="tl-item"><span class="tl-time">09:00</span>圣家堂（按预约时段，<b>务必提前 15 分钟到，迟到可能拒绝入场</b>；上午受难面冷光最梦幻）</div>
+          <div class="tl-item"><span class="tl-time">12:00</span>步行 10 分钟到圣保罗医院（粉色穹顶的现代主义建筑群，游客少、出片好，约 €17）</div>
+          <div class="tl-item"><span class="tl-time">14:00</span>兰布拉大道（<b>看好包！</b>）→ 博盖利亚市场小吃巡礼（周六正常营业）</div>
+          <div class="tl-item"><span class="tl-time">15:00</span>哥特区：主教座堂、国王广场，中世纪窄巷白天更有细节</div>
+          <div class="tl-item"><span class="tl-time">16:30</span>格拉西亚大道 → 巴特罗之家（按预约时段）</div>
+          <div class="tl-item"><span class="tl-time">18:00</span>米拉之家（建议傍晚场，屋顶露台看夕阳、拍全景）</div>
+        </div>
+        <div class="tip-box"><span class="tt">贴士</span>今天是周六——两国多数商店周日歇业，<b>顺路补货</b>（水、零食、日用品）；哥特区+市场内容从 9/18 挪到今天（博盖利亚周日休息，周六来正好）。教堂着装遮肩遮膝，随身带薄围巾。</div>
+        <div class="food-line"><span class="fl">今日美食</span>博盖利亚鲜榨果汁+伊比利亚火腿；晚上尝试海鲜饭（Paella，注意正宗海鲜饭多为午餐供应，晚餐可选墨鱼汁饭）。</div>
+      </div>
+    </div>
+
+    <!-- D9 -->
+    <div class="day-card c-bcn" id="d9">
+      <div class="day-head">
+        <div class="day-num"><div class="dn">D9</div><div class="dd">9/20 周日</div></div>
+        <h3>桂尔公园 + 蒙锥克山</h3><span class="dtag">需票：桂尔公园</span>
+      </div>
+      <div class="day-body">
+        <div class="tl">
+          <div class="tl-item"><span class="tl-time">09:00</span>桂尔公园（按预约时段入场，<b>迟到作废</b>；位置较偏，可打车或乘公交，地铁需爬坡）</div>
+          <div class="tl-item"><span class="tl-time">12:30</span>出园午餐</div>
+          <div class="tl-item"><span class="tl-time">15:00</span>蒙锥克山：缆车、MNAC 国家艺术博物馆外观</div>
+          <div class="tl-item"><span class="tl-time">19:00</span>魔幻喷泉（演出请行前查当周排期，周日排期可能与周六不同）</div>
+          <div class="tl-item"><span class="tl-time">20:30</span>西班牙广场附近晚餐</div>
+          <div class="tl-item"><span class="tl-time">22:00</span>回住宿整理行李（明天退房赶高铁）</div>
+        </div>
+        <div class="tip-box"><span class="tt">贴士</span>桂尔公园在周日、人流更大，票务必早订；明天 AVE 高铁已购票（11:00 开车），今晚整理行李时把高铁电子票（0006 车 16C/16D）离线保存。</div>
+      </div>
+    </div>
+
+    <!-- D10 -->
+    <div class="day-card c-mad" id="d10">
+      <div class="day-head">
+        <div class="day-num"><div class="dn">D10</div><div class="dd">9/21 周一</div></div>
+        <h3>AVE 高铁 → 马德里 + 索菲亚之夜</h3><span class="dtag">AVE 03112 · 11:00–14:17 · 索菲亚唯一窗口</span>
+      </div>
+      <div class="day-body">
+        <div class="tl">
+          <div class="tl-item"><span class="tl-time">09:30</span>早餐后退房，地铁/打车前往 Barcelona Sants 站（国际票建议开车前 40–45 分钟到站，大屏查站台）</div>
+          <div class="tl-item"><span class="tl-time">11:00–14:17</span>AVE 03112 直达马德里 Atocha（3h17m；座位 0006 车厢 16C/16D；Básico 不可退票）</div>
+          <div class="tl-item"><span class="tl-time">14:40</span>Atocha 车站内有一片热带花园，出站前顺路一看；地铁/打车入住 Apt. Begoña（9/21–9/23，2 晚）</div>
+          <div class="tl-item"><span class="tl-time">15:30</span>太阳门广场（零公里标志 + 熊抱杨莓树市徽）→ 马约尔广场</div>
+          <div class="tl-item"><span class="tl-time">17:00</span>圣米盖尔市场小吃巡礼</div>
+          <div class="tl-item"><span class="tl-time">19:00</span>索菲亚王后艺术中心（周一开放至 21:00；《格尔尼卡》在 205/206 厅；从 Atocha 步行可达，顺路动线）</div>
+        </div>
+        <div class="tip-box"><span class="tt">贴士</span>这是此行参观索菲亚的<b>唯一窗口</b>——明天周二闭馆。AVE 票不可退、改签费 ¥82 起，请按 11:00 发车时间倒排出门时间；免费行李额为大件 30 寸 ×3 件，无需担心行李。</div>
+        <div class="food-line"><span class="fl">今日美食</span>圣米盖尔市场小食巡礼：海胆小串、Gilda 酒签小食、现切火腿 + Sangria。</div>
+      </div>
+    </div>
+
+    <!-- D11 -->
+    <div class="day-card c-mad" id="d11">
+      <div class="day-head">
+        <div class="day-num"><div class="dn">D11</div><div class="dd">9/22 周二</div></div>
+        <h3>马德里精华一日</h3><span class="dtag">需票：普拉多 · 弗拉门戈</span>
+      </div>
+      <div class="day-body">
+        <div class="tl">
+          <div class="tl-item"><span class="tl-time">09:00</span>普拉多博物馆（全年开放，周二没问题；委拉斯开兹《宫娥》、戈雅展厅，预留 3 小时）</div>
+          <div class="tl-item"><span class="tl-time">12:30</span>丽池公园、水晶宫</div>
+          <div class="tl-item"><span class="tl-time">15:00</span>阿尔卡拉门 → 萨巴蒂尼花园与马德里王宫外观（时间紧可视体力取舍）</div>
+          <div class="tl-item"><span class="tl-time">18:30</span>格兰大道逛街 + 晚餐</div>
+          <div class="tl-item"><span class="tl-time">20:00</span>德波神庙看日落（9 月下旬日落约 20:15，提前到场占位）</div>
+          <div class="tl-item"><span class="tl-time">晚 20:00–21:00 场</span>弗拉门戈演出（按预订场次；若订 20:00 场，可与德波日落调换顺序，日落改夜游）</div>
+        </div>
+        <div class="tip-box"><span class="tt">贴士</span>马德里只剩这一个完整日，节奏较满，量力而行；普拉多闭馆前 2 小时免费但排队人极多，建议按常规票入场。</div>
+        <div class="food-line"><span class="fl">今日美食</span>马德里经典 Churros con chocolate（西班牙油条蘸热巧克力）；晚餐可尝 Cocido 马德里炖菜。</div>
+      </div>
+    </div>
+
+    <!-- D12 -->
+    <div class="day-card c-fly" id="d12">
+      <div class="day-head">
+        <div class="day-num"><div class="dn">D12</div><div class="dd">9/23 周三</div></div>
+        <h3>返程 · 马德里 → 重庆 → 北京</h3><span class="dtag">预留退税时间</span>
+      </div>
+      <div class="day-body">
+        <div class="tl">
+          <div class="tl-item"><span class="tl-time">07:30</span>退房，打车前往马德里机场 T1（HU728 为海南航空，建议 08:00 前抵达机场）</div>
+          <div class="tl-item"><span class="tl-time">08:00–10:00</span>办理退税盖章（<b>务必预留 3 小时</b>，详见注意事项）</div>
+          <div class="tl-item"><span class="tl-time">11:05</span>HU728 起飞，次日 05:00 抵重庆</div>
+          <div class="tl-item"><span class="tl-time">05:00–21:30</span>重庆中转 16.5 小时：行李若直挂北京，可出机场吃个火锅再回来；如想入境休息，请确认申根签证返程边检手续已办妥</div>
+          <div class="tl-item"><span class="tl-time">21:30</span>HU7268 返京</div>
+        </div>
+        <div class="tip-box"><span class="tt">贴士</span>出发前 48 小时在线值机全部航班；护照、退税单、电子票放在随手可取的位置。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 注意事项 ================= -->
+<section id="tips">
+  <div class="container">
+    <div class="sec-head"><span class="sec-no">05</span><h2>旅行注意事项</h2></div>
+    <p class="sec-sub">安全防盗最重要 · 习惯规则 · 交通省钱 · 退税购物 · 其他细节</p>
+
+    <div class="tips-grid">
+      <div class="tip-card hot">
+        <h3><span class="no">1</span>安全防盗（最重要）</h3>
+        <ul>
+          <li>巴塞罗那兰布拉大道、哥特区、地铁 L3 线，巴黎地铁 1/4 号线、卢浮宫周边，马德里太阳门，是欧洲<b>扒手最密集的区域</b>。双肩包背前面，手机勿放后兜。</li>
+          <li>常见骗局：餐厅外「问卷签名」、街头「捡戒指送你」、地铁闸机口「帮你买票的热心人」——<b>一律摆手拒绝</b>。</li>
+          <li>护照原件锁在住宿保险箱，随身只带复印件 + 手机照片；现金分两处放，备一张小额零钞应对纠缠。</li>
+          <li>咖啡馆、餐厅露台的包不要挂椅背或放脚边，「抢包骑车跑」在巴塞罗那很常见。</li>
+        </ul>
+      </div>
+      <div class="tip-card">
+        <h3><span class="no">2</span>当地习惯与规则</h3>
+        <ul>
+          <li><b>用餐时间：</b>西班牙午餐 14:00–16:00、晚餐 21:00 后才算正餐点；很多餐厅 17:00–20:00 不开伙，只有 tapas 吧全天营业。法国餐厅午餐 12:00–14:00，过点不候。</li>
+          <li><b>小费：</b>两国均不强制；法国账单已含服务费（service compris），可留 1–2 欧零钱；西班牙凑整即可。</li>
+          <li><b>博物馆闭馆日：</b>卢浮宫周二闭馆、索菲亚周二闭馆、普拉多全年开放；多数法国市政博物馆周一闭馆。新行程已按此排布。</li>
+          <li><b>周日商店：</b>两国多数商店周日歇业，买补给请赶在周六（9/19 巴塞罗那正好可以补货）。</li>
+          <li><b>罢工与延误：</b>法国铁路/航空偶有罢工，出发前 48 小时查一下航班与市内交通状态；9/15 与 9/18 两段欧洲内陆航班均为廉航，务必前一晚完成线上值机；<b>VY1522 历史准点率仅 34%</b>，当日行程保留弹性。</li>
+          <li><b>摩纳哥一日：</b>摩纳哥非申根签约国但经由法国往来等同申根区内流动，随身带好护照原件（赌场入内也需查验）；多数手机漫游套餐包含摩纳哥，出发前确认一下。</li>
+        </ul>
+      </div>
+      <div class="tip-card wide">
+        <h3><span class="no">3</span>交通省钱与乘车要点</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th style="width:130px">城市 / 区间</th><th>要点</th></tr></thead>
+            <tbody>
+              <tr><td><b>巴黎</b></td><td>地铁买单程 t+ 票或用手机 Navigo Easy 卡充值；两天行程约需 6–8 次乘车，<b>不必买旅游通票</b>。去奥利机场：地铁 <b>14 号线直达 Orly 3</b>（约 30–40 分钟）。</td></tr>
+              <tr><td><b>尼斯</b></td><td>公交电车通用，可在车上或 App 购票；去西米耶区乘 5 路或 15 路；去埃兹乘 82 路（班次少，上午出行请查时刻表）。机场往返市区乘 <b>Tram 2</b>（T1/T2 均停靠，约 20 分钟进市区）。</td></tr>
+              <tr><td><b>蔚蓝海岸火车</b></td><td>尼斯—摩纳哥—埃兹一线的 TER 火车班次密集、现场购票即可，是看海岸线最划算的方式。</td></tr>
+              <tr><td><b>巴塞罗那</b></td><td>买 <b>T-casual 10 次卡（约 €12）</b>最划算，可多人各刷一张，不可共用。</td></tr>
+              <tr><td><b>马德里</b></td><td>机场/市区打车打表；市内地铁 10 次卡可多人共用（递卡进站）。</td></tr>
+              <tr><td><b>跨国高铁</b></td><td>已购 <b>AVE 03112</b>（9/21 11:00 Sants → 14:17 Atocha），Básico 票<b>不可退票</b>、改签费 ¥82 起；日后如需改签请尽早通过购票平台操作。电子票存手机即可。</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="tip-card">
+        <h3><span class="no">4</span>退税与购物</h3>
+        <ul>
+          <li>同店同日消费满额（法国约 €100，西班牙无最低门槛按商店政策）可办退税，记得<b>带护照原件</b>结账时索要退税单。</li>
+          <li>离境时在马德里机场办理：西班牙购买的用 <b>DIVA 自助机扫码</b>；法国购买的需海关人工盖章，故 D12 务必<b>提前 3 小时到机场</b>。</li>
+          <li>退税方式选<b>信用卡到账</b>比例更高，现金退税排队但立即可拿。</li>
+        </ul>
+      </div>
+      <div class="tip-card">
+        <h3><span class="no">5</span>其他细节</h3>
+        <ul>
+          <li>9 月中旬巴黎约 12–22°C 早晚凉，尼斯 / 巴塞罗那 / 马德里 18–30°C 偏热，<b>洋葱式穿衣</b>。</li>
+          <li>教堂类景点（圣家堂、圣母院、各大教堂）要求遮肩遮膝，随身带一条<b>薄围巾</b>最方便。</li>
+          <li>欧洲公厕多收费（€0.5–1），商场、博物馆内厕所免费，善加利用。</li>
+          <li>饮用水：两国自来水均可直饮，带折叠水杯；餐厅点 "tap water"（西：agua del grifo）免费。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 06 行李清单 ================= -->
+<section id="packing">
+  <div class="container">
+    <div class="sec-head"><span class="sec-no">06</span><h2>行李与物品准备清单</h2></div>
+    <p class="sec-sub">可勾选核对（自动保存在本机）· 出发前逐项打勾</p>
+
+    <div class="pack-progress">
+      <span class="pp-num" id="packPct">0 / 0</span>
+      <div class="pp-bar"><div class="pp-fill" id="packBar"></div></div>
+      <button class="reset-btn" id="packReset">清空重勾</button>
+    </div>
+
+    <div class="pack-grid">
+      <div class="gcard">
+        <h4><span><span class="gicon" style="background:var(--red)"></span>证件资金类（贴身携带）</span><span class="gcount">0/6</span></h4>
+        <ul>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">护照 + 申根签证</span></label><small>有效期需覆盖行程后 3 个月以上；复印 2 份分开放；摩纳哥一日游当天随身带护照原件</small></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">签证材料备查包</span></label><small>行程单、酒店订单、返程机票打印件（入境边检可能抽查）</small></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">信用卡 ×2</span></label><small>Visa + Mastercard 各一，开通境外支付与非接触付款</small></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">少量欧元现金</span></label><small>约 €200–300，小面额为主（小店、公厕、市集用）</small></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">电子门票离线包</span></label><small>所有景点 / 演出 / 高铁电子票截图 + PDF 存手机相册，邮箱各备份一份</small></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">旅行保险单</span></label><small>申根签证要求的医疗保险，保单打印随身携带</small></li>
+        </ul>
+      </div>
+      <div class="gcard">
+        <h4><span><span class="gicon" style="background:var(--blue)"></span>电子通讯类</span><span class="gcount">0/4</span></h4>
+        <ul>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">欧标转换插头（两圆脚，C 型）×2 + 插线板</span></label><small>同时充多设备</small></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">充电宝 + 数据线</span></label><small>充电宝 ≤20000mAh 随身登机；数据线多备一根</small></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">欧洲流量卡或 eSIM</span></label><small>覆盖法西两国，建议 10GB 以上；确认是否含摩纳哥；或开通运营商国际漫游包</small></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">离线地图与翻译包</span></label><small>Google Maps 提前下载巴黎 / 尼斯 / 巴塞罗那 / 马德里离线包；翻译 App 离线语言包</small></li>
+        </ul>
+      </div>
+      <div class="gcard">
+        <h4><span><span class="gicon" style="background:var(--teal)"></span>衣物与日用</span><span class="gcount">0/6</span></h4>
+        <ul>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">洋葱式穿搭</span></label><small>T 恤 + 薄毛衣 / 衬衫 + 防风外套；一条遮肩薄围巾（教堂备用兼防晒）</small></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">舒适的步行鞋</span></label><small>此行最重要装备——日均 1.5–2 万步；另备一双凉鞋</small></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">泳衣 + 沙滩垫或小毛巾</span></label><small>尼斯下海；尼斯海滩为石滩，沙滩垫很必要</small></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">墨镜、防晒霜</span></label><small>南法阳光很强</small></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">折叠雨伞或轻便雨衣</span></label><small>巴黎 9 月多阵雨</small></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">防盗腰包或带拉链斜挎小包</span></label><small>逛景点专用，越大牌的双肩包越招贼</small></li>
+        </ul>
+      </div>
+      <div class="gcard">
+        <h4><span><span class="gicon" style="background:var(--green)"></span>药品健康类</span><span class="gcount">0/3</span></h4>
+        <ul>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">常备药</span></label><small>感冒药、肠胃药（水土不服高发）、退烧药、创可贴、晕车药</small></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">处方药</span></label><small>带足量并保留英文说明书 / 处方，入境备查</small></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">药品备注</span></label><small>欧洲买药需处方且药店周日多关门，常用药务必自带</small></li>
+        </ul>
+      </div>
+      <div class="gcard" style="grid-column:1/-1">
+        <h4><span><span class="gicon" style="background:#5a6b7d"></span>长途飞行舒适包（去程红眼航班用）</span><span class="gcount">0/2</span></h4>
+        <ul>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">U 型枕、眼罩、耳塞、保湿喷雾（≤100ml）、一次性拖鞋</span></label></li>
+          <li class="pitem"><label><input type="checkbox"><span class="pt">中转休息备用</span></label><small>阿布扎比中转约 2 小时、重庆中转 16.5 小时：重庆段如需入境休息，备好洗漱小样随身带</small></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 07 实用速查 ================= -->
+<section id="quickref">
+  <div class="container">
+    <div class="sec-head"><span class="sec-no">07</span><h2>实用信息速查</h2></div>
+    <p class="sec-sub">紧急电话 · 使领馆 · 货币电源时差 · 天气 · 官网购票网站 · 行前检查单</p>
+
+    <div class="quick-grid">
+      <div class="panel" style="margin-bottom:0">
+        <div class="table-wrap">
+          <table>
+            <tbody>
+              <tr><td style="width:120px"><b>紧急电话</b></td><td>欧盟通用 <b>112</b>（报警/急救/火警，有英语服务）；法国报警 17，西班牙报警 091</td></tr>
+              <tr><td><b>中国驻外使领馆</b></td><td>驻法国使馆领事保护：+33-153758840；驻西班牙使馆：+34-915194242；外交部全球领保热线：+86-10-12308</td></tr>
+              <tr><td><b>货币</b></td><td>两国均为欧元（€）；刷卡普及率高，小店备现金</td></tr>
+              <tr><td><b>电源</b></td><td>230V / 50Hz，欧标两圆脚（C 型插座）</td></tr>
+              <tr><td><b>时差</b></td><td>9 月夏令时，法西均为 UTC+2，比北京时间晚 6 小时</td></tr>
+              <tr><td><b>语言</b></td><td>巴黎法语、尼斯法语、巴塞罗那西/加泰语、马德里西语；景点英语通用，学两句 Bonjour / Hola / Gracias 很加分</td></tr>
+              <tr><td><b>天气（9 月中旬）</b></td><td>巴黎 12–22°C 有阵雨；尼斯 18–27°C 晴；巴塞罗那 20–28°C；马德里 15–30°C 昼夜温差大</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="panel" style="margin-bottom:0">
+        <b style="color:var(--navy)">官方购票网站一览</b>
+        <div class="site-chips">
+          <a href="https://www.ticketlouvre.fr" target="_blank" rel="noopener">卢浮宫 ticketlouvre.fr</a>
+          <a href="https://www.toureiffel.paris" target="_blank" rel="noopener">铁塔 toureiffel.paris</a>
+          <a href="https://www.sagradafamilia.org" target="_blank" rel="noopener">圣家堂 sagradafamilia.org</a>
+          <a href="https://parkguell.barcelona" target="_blank" rel="noopener">桂尔公园 parkguell.barcelona</a>
+          <a href="https://www.casabatllo.es" target="_blank" rel="noopener">巴特罗之家 casabatllo.es</a>
+          <a href="https://www.lapedrera.com" target="_blank" rel="noopener">米拉之家 lapedrera.com</a>
+          <a href="https://www.museodelprado.es" target="_blank" rel="noopener">普拉多 museodelprado.es</a>
+          <a href="https://www.museoreinasofia.es" target="_blank" rel="noopener">索菲亚 museoreinasofia.es</a>
+          <a href="https://www.renfe.com" target="_blank" rel="noopener">西班牙高铁 renfe.com</a>
+          <a href="https://iryo.eu" target="_blank" rel="noopener">iryo.eu</a>
+          <a href="https://www.musee-oceano.mc" target="_blank" rel="noopener">摩纳哥海洋博物馆 musee-oceano.mc</a>
+        </div>
+        <small style="color:var(--muted);display:block;margin-top:12px">点击可直接跳转官网；部分站点国内访问不畅，可挂代理或落地后购买。</small>
+      </div>
+    </div>
+
+    <div class="panel">
+      <b style="color:var(--navy)">行前最后检查单（出发前 48 小时）</b> · <small style="color:var(--muted)">可勾选，自动保存</small>
+      <div style="margin-top:8px">
+        <label class="chk-item"><input type="checkbox" data-chk><span>① 三段航班 + 一段高铁全部在线值机 / 确认（泛航 TO7134 与伏林 VY1522 为廉航，需自行值机并核对行李额；AVE 03112 电子票离线保存，座位 0006 车 16C/16D）</span></label>
+        <label class="chk-item"><input type="checkbox" data-chk><span>② 所有门票电子凭证离线保存</span></label>
+        <label class="chk-item"><input type="checkbox" data-chk><span>③ 酒店入住时间确认（尤其 Airbnb 与房东约交接时间，尼斯、巴塞罗那、马德里的入离日期均已变动）</span></label>
+        <label class="chk-item"><input type="checkbox" data-chk><span>④ 查询法国是否有罢工预告</span></label>
+        <label class="chk-item"><input type="checkbox" data-chk><span>⑤ 信用卡境外支付限额与免密功能确认</span></label>
+        <label class="chk-item"><input type="checkbox" data-chk><span>⑥ 天气预报复查，调整衣物</span></label>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <b>西班牙 · 法国 12 日旅行攻略（详细版）</b><br>
+    行程日期 2026.09.12 – 09.23 · 路线：巴黎 — 尼斯 — 巴塞罗那 — 马德里 · 尼斯+1天 / 马德里−1天 修订版<br>
+    票价与开放信息整理自各景点官网及 2026 年公开旅行资讯，出行前请以官网最新公告为准。祝旅途愉快！
+  </div>
+</footer>
+
+<button id="backTop" title="回到顶部">&#8593;</button>
+
+<script>
+/* ---------- 倒计时 ---------- */
+(function(){
+  var dep=new Date('2026-09-12T19:40:00+08:00');
+  var ret=new Date('2026-09-24T02:00:00+08:00');
+  var el=document.getElementById('cd');
+  function pad(n){return n<10?'0'+n:n;}
+  function tick(){
+    var now=new Date(),diff=dep-now;
+    if(diff>0){
+      var d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);
+      el.textContent=d+' 天 '+pad(h)+' 时 '+pad(m)+' 分 '+pad(s)+' 秒';
+    }else if(now<ret){
+      var day=Math.min(Math.floor((now-dep)/86400000)+1,12);
+      el.textContent='行程进行中 · 第 '+day+' 天';
+    }else{
+      el.textContent='本行程已结束，期待下一次出发';
+    }
+  }
+  tick();setInterval(tick,1000);
+})();
+
+/* ---------- 导航高亮 ---------- */
+(function(){
+  var links=[].slice.call(document.querySelectorAll('.navbar a[href^="#"]'));
+  var map={};
+  links.forEach(function(a){var id=a.getAttribute('href').slice(1);(map[id]=map[id]||[]).push(a);});
+  var obs=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting&&map[e.target.id]){
+        links.forEach(function(a){a.classList.remove('on');});
+        map[e.target.id].forEach(function(a){a.classList.add('on');});
+      }
+    });
+  },{rootMargin:'-10% 0px -78% 0px'});
+  [].slice.call(document.querySelectorAll('main section[id]')).forEach(function(s){obs.observe(s);});
+})();
+
+/* ---------- 行李清单 ---------- */
+(function(){
+  var boxes=[].slice.call(document.querySelectorAll('#packing input[type=checkbox]'));
+  var bar=document.getElementById('packBar'),pct=document.getElementById('packPct');
+  function upd(){
+    var done=boxes.filter(function(b){return b.checked}).length;
+    var p=boxes.length?Math.round(done/boxes.length*100):0;
+    bar.style.width=p+'%';
+    pct.textContent=done+' / '+boxes.length+' 项已备好（'+p+'%）';
+    [].slice.call(document.querySelectorAll('#packing .gcard')).forEach(function(card){
+      var bs=[].slice.call(card.querySelectorAll('input[type=checkbox]'));
+      var c=bs.filter(function(b){return b.checked}).length;
+      var el=card.querySelector('.gcount');
+      if(el)el.textContent=c+'/'+bs.length;
+      card.classList.toggle('done',bs.length>0&&c===bs.length);
+    });
+    var st={};boxes.forEach(function(b,i){st[i]=b.checked});
+    try{localStorage.setItem('trip_packing',JSON.stringify(st))}catch(e){}
+  }
+  boxes.forEach(function(b){b.addEventListener('change',upd)});
+  document.getElementById('packReset').addEventListener('click',function(){
+    boxes.forEach(function(b){b.checked=false});upd();
+  });
+  try{
+    var s=JSON.parse(localStorage.getItem('trip_packing')||'{}');
+    boxes.forEach(function(b,i){b.checked=!!s[i]});
+  }catch(e){}
+  upd();
+})();
+
+/* ---------- 行前检查单 ---------- */
+(function(){
+  var cbs=[].slice.call(document.querySelectorAll('input[data-chk]'));
+  function upd(){
+    var st={};cbs.forEach(function(b,i){st[i]=b.checked});
+    try{localStorage.setItem('trip_checklist',JSON.stringify(st))}catch(e){}
+  }
+  cbs.forEach(function(b){b.addEventListener('change',upd)});
+  try{
+    var s=JSON.parse(localStorage.getItem('trip_checklist')||'{}');
+    cbs.forEach(function(b,i){b.checked=!!s[i]});
+  }catch(e){}
+})();
+
+/* ---------- 回到顶部 ---------- */
+(function(){
+  var btn=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    btn.classList.toggle('show',window.scrollY>600);
+  });
+  btn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+})();
+</script>
+</body>
+</html>
